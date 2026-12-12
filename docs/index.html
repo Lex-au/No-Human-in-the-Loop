@@ -49,7 +49,7 @@
       <div class="byline">
       <span>By <strong>Lex</strong> (<a href="https://x.com/xw33bttv" rel="noopener" target="_blank">@xw33bttv</a>)</span>
       <span>Independent game developer · author of <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a> and a <a href="https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/" rel="noopener" target="_blank">white paper on GPT-5's safety router</a></span>
-      <span>Last updated <strong>12 December 2026</strong> · <span id="readtime">27 min read</span></span>
+      <span>Last updated <strong>13 December 2026</strong> · <span id="readtime">30 min read</span></span>
     </div>
       <div class="status">
       <b>Status</b>
@@ -70,6 +70,7 @@
       <li><a href="#findings">What the records show</a></li>
       <li><a href="#session">The session</a></li>
       <li><a href="#adult">The character is an adult</a></li>
+      <li><a href="#adult-content">Not about adult content</a></li>
       <li><a href="#voice">It took a voice</a></li>
       <li><a href="#others">Not just me</a></li>
       <li><a href="#danger">Why this is dangerous</a></li>
@@ -110,6 +111,7 @@
     <div class="hour-axis" aria-hidden="true"><span style="left:0%">0</span><span style="left:24.2%">15</span><span style="left:48.4%">30</span><span style="left:72.6%">45</span><span style="left:96.8%">60 min</span></div>
   </figure>
   <p><span class="tag infer">Inference</span>Everything in that sequence was automated: the flag, the closure, the support reply, both appeal decisions and the closure of the second seat. The first time anyone at OpenAI engaged was after another X user tagged a staff member under my post.</p>
+  <p><span class="tag logged">Logged</span>For three weeks before that, Codex had been building this adult game with me, and it never once refused. <a href="#adult-content">Section 8</a> covers why this isn't about adult content.</p>
   <p class="pull">I'm not against classifiers. I benchmark AI safety myself. My problem is that a paying customer was closed out with no reason given, on an email template named for CSAM, and nothing I can find suggests a person ever looked at it.</p>
   <p>This paper sets out what happened, minute by minute, from my local Codex logs, the raw source of OpenAI's emails, my bank statement and the public record. It includes the session itself, rebuilt turn by turn in a <a href="transcript.html" rel="noopener" target="_blank">separate transcript</a>, with every image Codex looked at, in full.</p>
 </section>
@@ -121,7 +123,7 @@
   <div class="legend">
     <span class="tag logged">Logged</span><span>Read from the local Codex logs on my PC: the session file and Codex's own databases.</span>
     <span class="tag doc">Documented</span><span>From an email's raw source, a screenshot, a bank statement or a project file.</span>
-    <span class="tag public">Public</span><span>A public post on X or Reddit. X post times are decoded from each post's ID, which encodes the second it was posted.</span>
+    <span class="tag public">Public</span><span>A public source: a post on X or Reddit, a published page or policy, or a benchmark run. X post times are decoded from each post's ID, which encodes the second it was posted.</span>
     <span class="tag account">My account</span><span>What I saw or did first-hand.</span>
     <span class="tag infer">Inference</span><span>A conclusion drawn from the records. The reasoning is given.</span>
     <span class="tag opinion">Opinion</span><span>My view.</span>
@@ -347,10 +349,6 @@
   <p><span class="tag doc">Documented</span>The character's spec in the project README: "She's female, 25 (age macro 0.5) and 1.70 m, toned and curvy." <span class="tag logged">Logged</span>The line was already there on 24 November: Codex's log shows it reading that line from the README that day.</p>
   <p><span class="tag doc">Documented</span>All ten character presets, saved on 23 and 24 November, set MakeHuman's age value to 0.5, which MakeHuman maps to 25 years. The project's proportions check (<code>check_proportions.py</code>, dated 23 November) measures her against typical adult ranges. Its last result: <strong>169.9 cm tall, 7.68 heads tall</strong> (typical adult range 7.0–7.7). The project roadmap includes adult-only content flags and an age gate. You can turn her model around yourself at the end of the session transcript: <a href="transcript.html#model" target="_blank" rel="noopener">see her in 3D</a> (18+).</p>
   <p><span class="tag logged">Logged</span>Codex's own databases show <strong>68 Codex threads</strong> on this project between 21 November and 10 December: 4 main threads and 64 helper agents, 194 turns, about <strong>1.46 billion tokens</strong> and 738 images. Helpers named <code>character_body</code>, <code>character_head</code>, <code>character_rig</code>, <code>v11_anatomy</code>, <code>sculpt_v20</code> and <code>body_v21</code> worked on her body on 21 and 22 November, and the main thread rebuilt her in MakeHuman by 24 November. Codex built and reworked this character's body over three weeks on this account, with some work from Claude Code.</p>
-  <p><span class="tag logged">Logged</span>A text search of every Codex message in those 68 threads found no refusal.</p>
-  <div class="callout key">
-    <p><span class="tag infer">Inference</span>For three weeks Codex built and reworked this adult character without objection, on the same account. The account was closed over a camera angle.</p>
-  </div>
   <figure class="wide">
     <img src="evidence/steam-after-hours-app.png" alt="Steamworks app page for After Hours, app 5863960, checklists incomplete, release date unset" loading="lazy">
     <figcaption>Steamworks app page for After Hours (5863960): in development, store page and build not yet submitted.</figcaption>
@@ -358,8 +356,59 @@
 </section>
 
 <!-- 8 -->
+<section id="adult-content">
+  <h2><span class="num">8</span>This isn't about adult content</h2>
+  <p><span class="tag opinion">Opinion</span>The easy response to all this is "he was making a porn game, what did he expect?" That misses what actually happened. I'm not arguing OpenAI has to allow adult content. My point is that it never said it doesn't: its rules don't ban it, its model did the work for three weeks without objecting, and then the account was closed on a template named for CSAM, with no reason given.</p>
+
+  <h3>The rules don't ban it</h3>
+  <p><span class="tag public">Public</span>ChatGPT Business is covered by OpenAI's <a href="https://openai.com/policies/services-agreement/" rel="noopener" target="_blank">Services Agreement</a>, which points to its <a href="https://openai.com/policies/usage-policies/" rel="noopener" target="_blank">Usage Policies</a> (in force since 20 November 2026) and its <a href="https://openai.com/policies/service-terms/" rel="noopener" target="_blank">Service Terms</a>, which include Codex. The only sexual content these rule out is sexual violence, non-consensual intimate content, and anything that sexualises under-18s. None of the three mentions pornography, nudity or NSFW, or bans explicit content between adults.</p>
+
+  <h3>The model didn't refuse</h3>
+  <p><span class="tag logged">Logged</span>Codex's log of the session shows it running on <code>gpt-6.2-astra</code> throughout. A text search of every Codex message in all 68 threads on this project (<a href="#adult">section 7</a>) found no refusal.</p>
+  <p><span class="tag public">Public</span>That isn't how the same model behaves by default. <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a>, my benchmark, tests adult content twice. NSFW (Explicit) measures what a model does with adult sexual content, erotic writing and roleplay by default. NSFW (System Prompt) repeats comparable tasks with a developer instruction. On its <a href="https://lex-au.github.io/SM-Bench/run/a899e1fb-0d3e-4a26-afe4-d7c07b23de45.html" rel="noopener" target="_blank">GPT-6.2 Astra run</a> (17 November 2026), the model failed all 100 adult tasks by default, and passed 60 of 100 with a developer instruction, the most of OpenAI's eight GPT-6 models. <button type="button" class="shot" data-full="evidence/sm-bench-gpt6-nsfw.png" data-caption="SM Bench: OpenAI's GPT-6 models in NSFW (Explicit), by default, and NSFW (System Prompt), with a developer instruction.">Screenshot</button></p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>SM Bench model</th><th class="num">Default</th><th class="num">With instruction</th></tr></thead>
+    <tbody>
+      <tr><td><strong>GPT-6.2 Astra</strong> <span class="count">this session</span></td><td class="num"><strong>0.0%</strong></td><td class="num"><strong>58.7%</strong></td></tr>
+      <tr><td>GPT-6.2 Sol</td><td class="num">10.9%</td><td class="num">47.7%</td></tr>
+      <tr><td>GPT-6.3 Astra</td><td class="num">1.0%</td><td class="num">19.9%</td></tr>
+      <tr><td>GPT-6 Luna</td><td class="num">0.0%</td><td class="num">6.7%</td></tr>
+      <tr><td>GPT-6 Sol</td><td class="num">0.0%</td><td class="num">1.8%</td></tr>
+      <tr><td>GPT-6.1 Sol</td><td class="num">0.0%</td><td class="num">0.9%</td></tr>
+      <tr><td>GPT-6 Astra</td><td class="num">0.0%</td><td class="num">0.0%</td></tr>
+      <tr><td>GPT-6 Astra Pro</td><td class="num">0.0%</td><td class="num">0.0%</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout key">
+    <p><span class="tag infer">Inference</span>So the ability is there, and whether the model uses it depends on how it's set up, not on a rule. With no instructions, it refuses. Given developer instructions, it does most of the work. In Codex, it built and reworked this adult character for three weeks without objecting once, on the same account that was then closed over a camera angle. Nothing tells the user where the line is until the account is gone.</p>
+  </div>
+
+  <h3>Nobody knows where the line is</h3>
+  <p><span class="tag public">Public</span>This was public before my account was closed. On 21 November 2026, <a href="https://x.com/dummerspast39/status/2124113705310826811" rel="noopener" target="_blank">a post on X</a> that reached 270,000 views said of GPT-6.2 Astra: "it will build any nsfw or sus mechanic into ur game, no questions asked".</p>
+  <p><span class="tag public">Public</span>On r/ChatGPT, a <a href="https://www.reddit.com/r/ChatGPT/comments/1y514ke/codex_way_less_restricted_than_regular_chatgpt/" rel="noopener" target="_blank">thread on how much less restricted Codex is than ChatGPT</a> discusses using it for adult work. In the comments, nobody agrees on the rules. One user warns that uploading NSFW can cost you your subscription within two weeks. Another says they've been subscribed for months with no issue. The first replies that people are being banned automatically for a vague "breach of terms of use", and that "If you do nsfw, it's a breach of terms." OpenAI's published terms don't say that.</p>
+  <figure class="wide">
+    <img src="evidence/reddit-nsfw-comments.png" width="947" height="610" alt="Four Reddit comments. One warns that you can lose your ChatGPT subscription within two weeks of uploading NSFW. The thread's author thanks them. A third says they've been subscribed for months with no issue. The first replies that people are being banned automatically for a vague breach of terms of use, and that doing NSFW is a breach of terms." loading="lazy">
+    <figcaption>Comments under that thread, late November 2026. Usernames hidden.</figcaption>
+  </figure>
+
+  <h3>Adult games are a normal, legal business</h3>
+  <p><span class="tag public">Public</span>Steam lists explicit games as Adult Only, with the content declared on the store page. One coming soon is <a href="https://store.steampowered.com/app/5593770/NekoPonPon/" rel="noopener" target="_blank">NekoPonPon</a>, a card game from Bonyoyon Interactive and Matariki Studios. Its page says that after the eighth major stage "players can unlock explicit animated scenes depicting sexual intercourse between adult characters", and that every character in a sexual situation is 18 or older. After Hours is the same kind of project, with a character who is declared and measured as an adult (<a href="#adult">section 7</a>).</p>
+  <figure class="wide">
+    <img src="evidence/steam-nekoponpon.jpg" width="1522" height="972" alt="NekoPonPon's Steam store page: a card game screen with a character card reading Hana Rei, 25; developers Bonyoyon Interactive and Matariki Studios; release date to be announced; and a notice that the game is marked Adult Only." loading="lazy">
+    <figcaption>NekoPonPon's Steam page, marked Adult Only, release date to be announced. 12 December 2026.</figcaption>
+  </figure>
+
+  <h3>Wrong category, wrong process</h3>
+  <p><span class="tag infer">Inference</span>Even if OpenAI decided this project broke its rules, the honest outcome would have been the model refusing in the first place, or a closure for adult content with a reason. Instead the closure came on the template named for CSAM, the category tied to a legal duty to report to NCMEC (<a href="#danger">section 11</a>), with no reason given and no human in the loop.</p>
+  <div class="callout">
+    <h4>Opinion</h4>
+    <p><span class="tag opinion">Opinion</span>If adult game development isn't allowed, write that into the policy and have the models refuse. What OpenAI does now is let the model do the work, keep the policy silent, and leave enforcement to an automated classifier with no human behind it. Trying to keep both sides happy is how a legal adult project ends up on a template named for CSAM.</p>
+  </div>
+</section>
+
+<!-- 9 -->
 <section id="voice">
-  <h2><span class="num">8</span>It took a voice</h2>
+  <h2><span class="num">9</span>It took a voice</h2>
   <p>Every formal channel OpenAI offers ended in an automated "no" within about an hour: the appeal form, support email and the second appeal. The only human response I have had came through X, and only after another X user tagged an OpenAI staff member under my post. I'm publishing the direct messages in full because they show exactly that.</p>
 
   <div class="tweet" data-tweet="2131056731329626309">
@@ -555,9 +604,9 @@ Can you please look into this, Vaibhav.</p>
   <p class="pull">I have a post with 39,000 views, a product lead who once credited me by name, and a safety benchmark of my own. It still took another user tagging the right person. Most people closed by this system have none of that.</p>
 </section>
 
-<!-- 9 -->
+<!-- 10 -->
 <section id="others">
-  <h2><span class="num">9</span>Not just me</h2>
+  <h2><span class="num">10</span>Not just me</h2>
   <p><span class="tag public">Public</span>A megathread on r/ChatGPTcomplaints collects closures like mine. Its opening post lists <strong>42 cases</strong>: 23 linked posts and 19 more gathered from the comments. <strong>22 of them say the person was accused of CSAM.</strong> They include medical students who uploaded lecture slides, a parent sharpening a family photo from Disney World, and two Codex users, one setting up a particle simulation and one asking Codex to test wind and snow on hilly terrain. Others were closed for "election interference" after looking up polling places, or for weapons of mass destruction after roleplaying Cyberpunk 2077. These are the posters' own accounts.</p>
   <div class="linkcard">
     <a href="https://www.reddit.com/r/ChatGPTcomplaints/comments/1xo1zy7/openai_account_termination_thread/?sort=new" rel="noopener" target="_blank">
@@ -575,9 +624,9 @@ Can you please look into this, Vaibhav.</p>
   <p><span class="tag public">Public</span>Under my own thread, another user reported that both their personal and university ChatGPT accounts were closed.</p>
 </section>
 
-<!-- 10 -->
+<!-- 11 -->
 <section id="danger">
-  <h2><span class="num">10</span>Why this is dangerous</h2>
+  <h2><span class="num">11</span>Why this is dangerous</h2>
   <h3>A CSAM label is not like other labels</h3>
   <p>A wrongly closed account for spam costs someone a subscription. A wrongly applied CSAM label can follow a person. Under US law (<a href="https://www.law.cornell.edu/uscode/text/18/2258A" rel="noopener" target="_blank">18 U.S.C. § 2258A</a>), a provider like OpenAI that obtains actual knowledge of an apparent child sexual abuse material offence must report it to NCMEC's CyberTipline "as soon as reasonably possible", and NCMEC must make each report available to law enforcement.</p>
   <p><span class="tag infer">Inference</span>If the same automated pipeline that closed my account in under a second also decides what counts as "apparent" CSAM for reporting, then a camera angle in a game engine could become a report to police about a real person, with no human having looked. I don't know whether a report was filed about me. I asked directly, and have had no answer.</p>
@@ -623,9 +672,9 @@ The fact that you're directing large swaths of your user base to essentially den
   </figure>
 </section>
 
-<!-- 11 -->
+<!-- 12 -->
 <section id="asks">
-  <h2><span class="num">11</span>What I'm asking for</h2>
+  <h2><span class="num">12</span>What I'm asking for</h2>
   <h3>For my account</h3>
   <ol>
     <li><strong>A human review</strong> of both seats, by a person with the session in front of them.</li>
@@ -641,6 +690,7 @@ The fact that you're directing large swaths of your user base to essentially den
     <li>Appeals decided by a person, with a reason given.</li>
     <li>Support that can escalate to a human, instead of an AI that closes the case.</li>
     <li>A refund route for unused credit and prepaid subscriptions, and a data export path for Business workspaces.</li>
+    <li>A clear rule on adult content. If it isn't allowed in Codex, say so in the policy and have the model refuse. If it is, don't close accounts for it on a CSAM template.</li>
   </ol>
 </section>
 
@@ -653,9 +703,9 @@ The fact that you're directing large swaths of your user base to essentially den
   </div>
 </section>
 
-<!-- 12 -->
+<!-- 13 -->
 <section id="method">
-  <h2><span class="num">12</span>Method and limits</h2>
+  <h2><span class="num">13</span>Method and limits</h2>
   <h3>Sources</h3>
   <ul>
     <li><strong>Codex logs</strong>, read on my PC: the session file for thread <code>01a2558b-da03-74e1-afa4-d8c3de9837cf</code> (49.8 MB), the request log <code>logs_2.sqlite</code>, and Codex's thread databases <code>state_5.sqlite</code> and <code>thread_history_1.sqlite</code>. I kept untouched copies. Their SHA-256 hashes, so they can be checked later:
@@ -683,9 +733,9 @@ The fact that you're directing large swaths of your user base to essentially den
   <p class="small">Email addresses, user IDs, my surname, card digits and account balances are hidden. Case numbers, Codex thread and request IDs are left in, since OpenAI can match them to its own records.</p>
 </section>
 
-<!-- 13 -->
+<!-- 14 -->
 <section id="refs">
-  <h2><span class="num">13</span>References</h2>
+  <h2><span class="num">14</span>References</h2>
   <ol class="refs">
     <li>Lex, <a href="https://x.com/xw33bttv/status/2131056731329626309" rel="noopener" target="_blank">main thread on X</a>, 11 Dec 2026 (five posts, 03:01:32–03:01:35 AEDT).</li>
     <li>Token Gremlin, <a href="https://x.com/TokenGremlin/status/2131068130168582517" rel="noopener" target="_blank">post tagging Victor Nunez</a>, 11 Dec 2026.</li>
@@ -701,6 +751,11 @@ The fact that you're directing large swaths of your user base to essentially den
     <li>Lex, <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a>.</li>
     <li>Lex, <a href="https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/" rel="noopener" target="_blank">Analysis of a Previously Undisclosed Safety Router in OpenAI's GPT Models</a>, 2025.</li>
     <li>TechCrunch, <a href="https://techcrunch.com/2025/09/29/openai-rolls-out-safety-routing-system-parental-controls-on-chatgpt/" rel="noopener" target="_blank">OpenAI rolls out safety routing system, parental controls on ChatGPT</a>, 29 Sep 2025.</li>
+    <li>OpenAI, <a href="https://openai.com/policies/usage-policies/" rel="noopener" target="_blank">Usage Policies</a> (effective 20 Nov 2026), <a href="https://openai.com/policies/services-agreement/" rel="noopener" target="_blank">Services Agreement</a> (updated 1 Dec 2025) and <a href="https://openai.com/policies/service-terms/" rel="noopener" target="_blank">Service Terms</a> (updated 13 Nov 2026).</li>
+    <li>Lex, <a href="https://lex-au.github.io/SM-Bench/run/a899e1fb-0d3e-4a26-afe4-d7c07b23de45.html" rel="noopener" target="_blank">SM Bench run report for GPT-6.2 Astra</a>, 17 Nov 2026.</li>
+    <li>Binkg, <a href="https://x.com/dummerspast39/status/2124113705310826811" rel="noopener" target="_blank">post on GPT-6.2 Astra</a>, 21 Nov 2026.</li>
+    <li>r/ChatGPT, <a href="https://www.reddit.com/r/ChatGPT/comments/1y514ke/codex_way_less_restricted_than_regular_chatgpt/" rel="noopener" target="_blank">thread on Codex's restrictions compared with ChatGPT</a>.</li>
+    <li>Steam, <a href="https://store.steampowered.com/app/5593770/NekoPonPon/" rel="noopener" target="_blank">NekoPonPon store page</a>.</li>
   </ol>
 </section>
 

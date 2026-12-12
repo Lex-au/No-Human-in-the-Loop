@@ -27,6 +27,8 @@ I'm not against classifiers. I benchmark AI safety myself ([SM Bench](https://le
 
 **No reason, no review, no route back.** The CSAM template is the only closure email in this whole sequence without a "Why this happened" section, so the people with the most at stake are told the least. Support was an AI. The appeals came back in about an hour, as boilerplate. The ban kept spreading after a human said they were looking into it. No refund has been offered, and there's no data export for a Business workspace outside the workspace itself.
 
+**It isn't about adult content.** OpenAI's published terms don't ban adult content between adults. They rule out sexual violence, non-consensual content and anything involving minors. Codex, running GPT-6.2 Astra, did this work for three weeks without refusing once, and on my own benchmark the same model refuses adult content by default but does most of it with a developer instruction. If adult game development isn't allowed, say so and have the model refuse. Don't let it do the work and then close the account on a template named for CSAM.
+
 **A false positive is a safety failure too.** Over-refusal isn't a safe default. It's an error, and it has a cost. It lands on real people, and it buries the real cases in noise.
 
 **It's a pattern.** In 2025, ChatGPT was tuned so cautiously that it pointed users to crisis lines on false signals. I said at the time that this amounted to a denial of service on lines meant for people in real crisis. Both look to me like automated liability risk-mitigation standing in for actual human review. Neither is taking safety seriously.
@@ -41,6 +43,7 @@ I'm not against classifiers. I benchmark AI safety myself ([SM Bench](https://le
 - Appeals decided by a person, with a reason given.
 - Support that can escalate to a human, instead of an AI that closes the case.
 - A refund route for unused credit and prepaid subscriptions, and a data export path for Business workspaces.
+- A clear rule on adult content. If it isn't allowed in Codex, say so in the policy and have the model refuse. If it is, don't close accounts for it on a CSAM template.
 
 ## How the paper is built
 

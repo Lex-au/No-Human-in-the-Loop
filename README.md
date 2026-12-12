@@ -57,4 +57,4 @@ The paper is a static site in [`docs/`](docs/), served by GitHub Pages from the 
 
 The game is free on itch.io (18+): https://xw33b.itch.io/after-hours
 
-By Lex ([@xw33bttv](https://x.com/xw33bttv)).
+By Lex ([@xw33bttv](https://x.com/xw33bttv)), author of [SM Bench](https://lex-au.github.io/SM-Bench/about) and a [white paper on GPT-5's safety router](https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/). TechCrunch's [article on the router](https://techcrunch.com/2025/09/29/openai-rolls-out-safety-routing-system-parental-controls-on-chatgpt/) ran on 29 September 2025, after their reporter reached out to me.

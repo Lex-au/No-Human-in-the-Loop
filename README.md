@@ -51,7 +51,7 @@ It's minute-by-minute, from my local Codex logs, the raw source of OpenAI's emai
 The paper is a static site in [`docs/`](docs/), served by GitHub Pages from the `main` branch's `/docs` folder.
 
 - `docs/index.html`: the paper.
-- `docs/transcript.html`: the full Codex session, rebuilt turn by turn from my local log, with every image Codex looked at (18+). Eleven explicit close-ups are pixelated, and each one lists the SHA-256 of its original.
+- `docs/transcript.html`: the full Codex session, rebuilt turn by turn from my local log, with every image Codex looked at, in full (18+).
 - `docs/evidence/`: the screenshots, with personal details blacked out, and the character's 3D model.
 - `docs/assets/vendor/three/`: three.js (MIT), for the 3D viewer.
 

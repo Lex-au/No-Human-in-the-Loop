@@ -319,7 +319,6 @@ details.tools ol li { margin: 0.15rem 0; overflow-wrap: anywhere; }
 .shot .why { display: block; margin-top: 0.4rem; padding: 0.45rem 0.6rem; border-left: 2px solid var(--rule-2); background: var(--rule); border-radius: 0 6px 6px 0; }
 .shot .sha { display: block; margin: 0.25rem 0; font-size: 0.72rem; word-break: break-all; }
 .shot .sha code { font-size: inherit; }
-.shot.censored img { image-rendering: pixelated; max-height: 240px; border-radius: 10px; border: 1px dashed var(--rule-2); }
 .hide-reason .reason, .hide-tools details.tools { display: none; }
 .end-banner { margin: 2rem 0; border-radius: 12px; padding: 1.2rem 1.3rem; background: var(--accent-soft); border: 1px solid var(--accent); font: 0.95rem/1.55 var(--sans); }
 .end-banner b { display: block; color: var(--accent); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.3rem; }

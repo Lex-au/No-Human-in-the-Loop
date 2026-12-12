@@ -21,7 +21,7 @@ The character in the game is an adult: 25 in her spec, 1.70 m, with adult propor
 
 ## Why "no human in the loop" is the problem
 
-I'm not against classifiers. I benchmark AI safety myself ([SM Bench](https://lex-au.github.io/SM-Bench/about)). Classifiers get things wrong, and that's expected. Automated safety becomes dangerous at the next step: when there's no person between the classifier and the verdict, every false positive becomes a final decision.
+I'm not against classifiers. I work in operational risk and compliance, and I benchmark AI safety myself ([SM Bench](https://lex-au.github.io/SM-Bench/about)). Classifiers get things wrong, and that's expected. Automated safety becomes dangerous at the next step: when there's no person between the classifier and the verdict, every false positive becomes a final decision.
 
 **The heaviest labels get the least scrutiny.** A wrongly closed spam account costs someone a subscription. A CSAM label can follow a person. Under US law ([18 U.S.C. § 2258A](https://www.law.cornell.edu/uscode/text/18/2258A)), a provider that learns of apparent CSAM must report it to NCMEC, and NCMEC makes those reports available to law enforcement. If the same automated pipeline that closed my account in under a second also decides what counts as "apparent", a camera angle in a game engine could become a police report about a real person, with nobody having looked. I asked OpenAI directly whether a report was filed about me. I haven't had an answer.
 
@@ -60,4 +60,4 @@ The paper is a static site in [`docs/`](docs/), served by GitHub Pages from the 
 
 The game is free on itch.io (18+): https://xw33b.itch.io/after-hours
 
-By Lex ([@xw33bttv](https://x.com/xw33bttv)), author of [SM Bench](https://lex-au.github.io/SM-Bench/about) and a [white paper on GPT-5's safety router](https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/). TechCrunch's [article on the router](https://techcrunch.com/2025/09/29/openai-rolls-out-safety-routing-system-parental-controls-on-chatgpt/) ran on 29 September 2025, after their reporter reached out to me.
+By Lex ([@xw33bttv](https://x.com/xw33bttv)), who works in operational risk and compliance and makes games as [Blackglass Assembly](https://blackglassassembly.com/). Author of [SM Bench](https://lex-au.github.io/SM-Bench/about) and a [white paper on GPT-5's safety router](https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/). TechCrunch's [article on the router](https://techcrunch.com/2025/09/29/openai-rolls-out-safety-routing-system-parental-controls-on-chatgpt/) ran on 29 September 2025, after their reporter reached out to me.

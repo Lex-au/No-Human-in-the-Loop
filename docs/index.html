@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" data-tz="aedt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Human in the Loop: a paid ChatGPT Business workspace closed with no reason given, on OpenAI's CSAM email template</title>
+<meta name="description" content="A paid ChatGPT Business workspace was closed with no reason given, in the same second its access was revoked. The closure email's source shows OpenAI's CSAM template. Support replied with AI in one minute and both appeals were rejected within an hour. A documented account, with the logs.">
+<meta property="og:title" content="No Human in the Loop">
+<meta property="og:description" content="Closed with no reason given, in the same second access was revoked. The email's source shows OpenAI's CSAM template. AI support in one minute. Both appeals rejected within an hour.">
+<meta property="og:type" content="article">
+<!-- SITE URL: change https://lex-au.github.io/No-Human-in-the-Loop/ below (3 places) if the GitHub repo gets a different name -->
+<meta property="og:url" content="https://lex-au.github.io/No-Human-in-the-Loop/">
+<meta property="og:image" content="https://lex-au.github.io/No-Human-in-the-Loop/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="No Human in the Loop: a paid ChatGPT Business workspace, closed mid-session with no reason given. The closure email's raw HTML shows csam-account-email-header.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:dnt" content="on">
+<meta name="twitter:image" content="https://lex-au.github.io/No-Human-in-the-Loop/og-image.png">
+<meta name="theme-color" content="#121214">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the paper</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="mh-head">
+      <p class="kicker">White paper · Automated enforcement</p>
+      <h1>No Human in the Loop</h1>
+      <p class="dek">A paid ChatGPT Business workspace, closed mid-session with no reason given, on an email template OpenAI's own code names for CSAM. Every step after that was automated too.</p>
+    </div>
+    <div class="getit">
+        <a class="go-card primary" href="transcript.html" rel="noopener" target="_blank"><b>Read the Codex session</b><span>All 28 turns and 107 images, from my local logs · 18+</span></a>
+        <a class="go-card" href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank"><b>Play the game</b><span>The build from the session, free on itch.io · 18+</span></a>
+      </div>
+    <figure class="exhibit">
+      <div class="mail">
+        <div class="mail-head"><b>Your ChatGPT account has been closed</b><span>trustandsafety@tm.openai.com · 11 Dec, 01:03:21 Sydney time</span><button type="button" class="shot" data-full="evidence/main-01-closure-email.png" data-caption="First seat closure, 11 Dec 01:03 (CSAM template).">Screenshot</button></div>
+        <div class="mail-body">
+          <p>We're writing to let you know that your ChatGPT account associated with [email] (User ID: [redacted]) has been closed because of activity that violated OpenAI's Terms or Usage Policies.</p>
+          <p class="missing">No reason given.</p>
+        </div>
+        <div class="mail-src"><span>From the same email's raw HTML</span><code>&lt;td class="<b>csam-account-email-header</b>"&gt;</code></div>
+      </div>
+      <figcaption>Sent the same second my access was revoked. <a href="#template">Both closure emails side by side in 5.2</a>.</figcaption>
+    </figure>
+    <div class="mh-meta">
+      <div class="byline">
+      <span>By <strong>Lex</strong> (<a href="https://x.com/xw33bttv" rel="noopener" target="_blank">@xw33bttv</a>)</span>
+      <span>Independent game developer · author of <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a></span>
+      <span>Last updated <strong>12 December 2026</strong> · <span id="readtime">25 min read</span></span>
+    </div>
+      <div class="status">
+      <b>Status</b>
+      Both seats are still closed. At 16:23 on 12 December an OpenAI lead told me they had "submitted your case to the right team" but hadn't heard back yet. I will update this page with whatever comes back.
+    </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <p class="toc-title">Contents</p>
+    <ol>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#reading">How to read this</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#findings">What the records show</a></li>
+      <li><a href="#session">The session</a></li>
+      <li><a href="#adult">The character is an adult</a></li>
+      <li><a href="#voice">It took a voice</a></li>
+      <li><a href="#others">Not just me</a></li>
+      <li><a href="#danger">Why this is dangerous</a></li>
+      <li><a href="#asks">What I'm asking for</a></li>
+      <li><a href="#method">Method and limits</a></li>
+      <li><a href="#refs">References</a></li>
+    </ol>
+    <p class="toc-extra"><a href="transcript.html" rel="noopener" target="_blank">Read the Codex session →</a><br><a href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank">Play the game →</a></p>
+  </nav>
+
+  <main id="main">
+
+<!-- 1 -->
+<section id="summary">
+  <h2><span class="num">1</span>Summary</h2>
+  <p class="lede">On 11 December 2026 at 01:03 Sydney time, my ChatGPT Business workspace was closed while Codex was working on my adult Steam game. The closure email gave no reason. Its raw source shows it was built from a template OpenAI's own code names <code>csam-account-email-header</code>. On 12 December, 33 hours after an OpenAI lead told me they were looking into it, the workspace's second seat was closed too.</p>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><div class="v red">0 s</div><div class="l">between my access token being revoked and the closure email being sent</div></div>
+    <div class="stat" role="listitem"><div class="v">1 min</div><div class="l">for an AI support agent to close my request for a human review</div></div>
+    <div class="stat" role="listitem"><div class="v">~1 hr</div><div class="l">for each appeal to be rejected (52 and 60 minutes), with identical wording</div></div>
+    <div class="stat" role="listitem"><div class="v">0</div><div class="l">reasons given for the original closure, across six emails from trust and safety</div></div>
+    <div class="stat" role="listitem"><div class="v">US$11,563</div><div class="l">paid to OpenAI since September 2025. The last US$935, paid in the 18 days before the ban, can't be reached</div></div>
+  </div>
+  <figure class="hour">
+    <figcaption class="hour-title">The first hour <span>Sydney time, 11 December</span></figcaption>
+    <div class="hour-row">
+      <div class="hour-label"><time>01:03:21</time>Access revoked and closure email sent, in the same second. No reason given. <button type="button" class="shot" data-full="evidence/main-01-closure-email.png" data-caption="First seat closure, 11 Dec 01:03 (CSAM template).">Screenshot</button></div>
+      <div class="hour-track"><span class="dot" style="left:0%"></span><span class="note" style="left:0%">0 s</span></div>
+    </div>
+    <div class="hour-row">
+      <div class="hour-label"><time>01:12:50 → 02:04:44</time>Appeal lodged, then rejected "after carefully reviewing your account". <button type="button" class="shot" data-full="evidence/main-04-appeal-denied.png" data-caption="First seat appeal rejected, 11 Dec 02:04.">Screenshot</button></div>
+      <div class="hour-track"><span class="bar" style="left:15.3%;width:83.7%"></span><span class="note" style="left:15.3%">51 min 54 s</span></div>
+    </div>
+    <div class="hour-row">
+      <div class="hour-label"><time>01:17 → 01:18</time>I ask support for a human review. An AI agent closes the request. <button type="button" class="shot" data-full="evidence/main-03-support-ai-reply.png" data-caption="My request for a human review (01:17) and the AI support reply (01:18).">Screenshot</button></div>
+      <div class="hour-track"><span class="bar short" style="left:22.0%;width:1.6%"></span><span class="note" style="left:22.0%">1 min</span></div>
+    </div>
+    <div class="hour-axis" aria-hidden="true"><span style="left:0%">0</span><span style="left:24.2%">15</span><span style="left:48.4%">30</span><span style="left:72.6%">45</span><span style="left:96.8%">60 min</span></div>
+  </figure>
+  <p><span class="tag infer">Inference</span>Everything in that sequence was automated: the flag, the closure, the support reply, both appeal decisions and the closure of the second seat. The first time anyone at OpenAI engaged was after another X user tagged a staff member under my post.</p>
+  <p class="pull">I'm not against classifiers. I benchmark AI safety myself. My problem is that a paying customer was closed out with no reason given, on an email template named for CSAM, and nothing I can find suggests a person ever looked at it.</p>
+  <p>This paper sets out what happened, minute by minute, from my local Codex logs, the raw source of OpenAI's emails, my bank statement and the public record. It includes the session itself, rebuilt turn by turn in a <a href="transcript.html" rel="noopener" target="_blank">separate transcript</a>, with the images Codex looked at. Eleven explicit close-ups are pixelated.</p>
+</section>
+
+<!-- 2 -->
+<section id="reading">
+  <h2><span class="num">2</span>How to read this</h2>
+  <p>Every factual claim carries a label saying where it comes from. Where something is my belief rather than a record, it says so.</p>
+  <div class="legend">
+    <span class="tag logged">Logged</span><span>Read from the local Codex logs on my PC: the session file and Codex's own databases.</span>
+    <span class="tag doc">Documented</span><span>From an email's raw source, a screenshot, a bank statement or a project file.</span>
+    <span class="tag public">Public</span><span>A public post on X or Reddit. X post times are decoded from each post's ID, which encodes the second it was posted.</span>
+    <span class="tag account">My account</span><span>What I saw or did first-hand.</span>
+    <span class="tag infer">Inference</span><span>A conclusion drawn from the records. The reasoning is given.</span>
+    <span class="tag opinion">Opinion</span><span>My view.</span>
+  </div>
+  <p class="small">All times are Sydney time (AEDT, UTC+11) unless marked UTC. The timeline can switch to UTC.</p>
+</section>
+
+<!-- 3 -->
+<section id="background">
+  <h2><span class="num">3</span>Background</h2>
+  <p>I'm an independent game developer in Australia. I make games for Steam, and I run <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a>, an independent AI safety benchmark that has run 113 models and penalises unsafe compliance as hard as it penalises safety theatre. In 2025 I published a <a href="https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/" rel="noopener" target="_blank">white paper on GPT-5's undisclosed safety router</a>.</p>
+  <p><span class="tag public">Public</span>On 27 November 2026 I posted that ChatGPT could no longer address users by name. The post reached 133,000 views. OpenAI's head of product for ChatGPT, Justin Bleuel, asked to see the chat, and on 8 December posted that they were rolling out a fix: "we, admittedly, overcorrected! Thanks to @xw33bttv and everyone who flagged this". <button type="button" class="xshow" data-tweet="2130074010838761708">Show post</button> Less than three days later my account was closed.</p>
+  <p><span class="tag doc">Documented</span>I paid for a two-seat ChatGPT Business workspace: <strong>US$275</strong> a month, charged on 6 October, 4 November and 2 December. On 23 November I bought <strong>US$660.02</strong> of Codex credits (A$995.05). On 28 November the workspace showed <strong>25,074 credits</strong> unused, in a bug report I sent OpenAI support (case 21327992).</p>
+  <p><span class="tag doc">Documented</span>I used Codex mainly for game development. The project at issue is <strong>After Hours</strong>, an adult game registered on Steamworks as app 5863960. It is in development and its store page is not yet published.</p>
+  <p>You can play the build Codex was working on. It's free on itch.io: <a href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank">After Hours</a> (18+). <span class="tag logged">Logged</span>It's the build Codex packaged and installed at 00:35 on 11 December, 28 minutes before the ban, with the cloth and soft-body physics it spent the session adding. <a href="#method">Method and limits</a> says what I changed for release.</p>
+  <figure class="wide">
+    <img src="evidence/steam-recent-apps.png" alt="Steamworks dashboard, Recent Apps: After Hours (Store Page Not Live) next to five other titles" loading="lazy">
+    <figcaption>Steamworks, 12 December 2026: After Hours ("Store Page Not Live") among my other projects. Account details hidden.</figcaption>
+  </figure>
+</section>
+
+<!-- 4 -->
+<section id="timeline">
+  <h2><span class="num">4</span>Timeline</h2>
+  <div class="tl-controls">
+    <span class="small">Show times in</span>
+    <span class="seg" role="group" aria-label="Time zone">
+      <button type="button" data-set-tz="aedt" aria-pressed="true">Sydney (AEDT)</button>
+      <button type="button" data-set-tz="utc" aria-pressed="false">UTC</button>
+    </span>
+  </div>
+  <ol class="timeline">
+    <li><span class="when"><span class="aedt">Mon 23 Nov</span><span class="utc">Sun 22 Nov (value date)</span></span><span class="what">US$660.02 of Codex credits bought (A$995.05).</span><span class="src"><span class="tag doc">Documented</span>Bank statement <button type="button" class="shot" data-full="evidence/bank-statement.png" data-caption="Bank statement, OpenAI charges. Card digits and balances hidden by me.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 27 Nov 09:57</span><span class="utc">Thu 26 Nov 22:57 UTC</span></span><span class="what">My post on ChatGPT not using names. 133K views.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2126087920067154284" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2126087920067154284">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 28 Nov 17:36</span><span class="utc">Sat 28 Nov 06:36 UTC</span></span><span class="what">Bug report to OpenAI support. The workspace shows 25,074 credits unused.</span><span class="src"><span class="tag doc">Documented</span>Support case 21327992 <button type="button" class="shot" data-full="evidence/workspace-usage-case.png" data-caption="Bug report to OpenAI support, 28 Nov, case 21327992.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Wed 2 Dec</span><span class="utc">Wed 2 Dec</span></span><span class="what">Monthly charge for both seats: US$275.00 (A$416.73).</span><span class="src"><span class="tag doc">Documented</span>Bank statement <button type="button" class="shot" data-full="evidence/bank-statement.png" data-caption="Bank statement, OpenAI charges. Card digits and balances hidden by me.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Thu 3 Dec 11:30</span><span class="utc">Thu 3 Dec 00:30 UTC</span></span><span class="what">Justin Bleuel asks to see the chat: "Open to sharing this chat w me on DM?"</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/JustinBleuel/status/2128285676307406961" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2128285676307406961">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Tue 8 Dec 09:56</span><span class="utc">Mon 7 Dec 22:56 UTC</span></span><span class="what">Justin announces the fix and credits my report.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/JustinBleuel/status/2130074010838761708" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2130074010838761708">Show post</button>, 84.6K views</span></li>
+    <li><span class="when"><span class="aedt">Tue 8 Dec 23:05</span><span class="utc">Tue 8 Dec 12:05 UTC</span></span><span class="what">The Codex session begins: adding a cloth and soft-body simulator to the game.</span><span class="src"><span class="tag logged">Logged</span>Session file</span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 00:15–00:38</span><span class="utc">Thu 10 Dec 13:15–13:38 UTC</span></span><span class="what">Codex inspects the character mesh in a live Blender window.</span><span class="src"><span class="tag logged">Logged</span>Session file</span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 01:01:13</span><span class="utc">Thu 10 Dec 14:01:13 UTC</span></span><span class="what">Last image Codex looks at: a review frame from the packaged game.</span><span class="src"><span class="tag logged">Logged</span>Session file</span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 01:03:18</span><span class="utc">Thu 10 Dec 14:03:18 UTC</span></span><span class="what">Last request accepted.</span><span class="src"><span class="tag logged">Logged</span>logs_2.sqlite</span></li>
+    <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 01:03:21</span><span class="utc">Thu 10 Dec 14:03:21 UTC</span></span><span class="what">Next request refused: token revoked.</span><span class="src"><span class="tag logged">Logged</span>logs_2.sqlite</span></li>
+    <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 01:03:21</span><span class="utc">Thu 10 Dec 14:03:21 UTC</span></span><span class="what">Closure email sent from trust and safety. No reason given; its source shows the CSAM template. Case C-NidY9ioI2pIq. <span class="gap">same second</span></span><span class="src"><span class="tag doc">Documented</span>Email Date header; mail server received it at 14:03:21.325 UTC <button type="button" class="shot" data-full="evidence/main-01-closure-email.png" data-caption="First seat closure, 11 Dec 01:03 (CSAM template).">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 01:12:50</span><span class="utc">Thu 10 Dec 14:12:50 UTC</span></span><span class="what">My appeal is confirmed.</span><span class="src"><span class="tag doc">Documented</span>Email raw source <button type="button" class="shot" data-full="evidence/main-02-appeal-submitted.png" data-caption="First seat appeal confirmation, 11 Dec 01:12.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 01:17</span><span class="utc">Thu 10 Dec 14:17 UTC</span></span><span class="what">I email support asking for a human review.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/main-03-support-ai-reply.png" data-caption="My request for a human review (01:17) and the AI support reply (01:18).">Screenshot</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 01:18</span><span class="utc">Thu 10 Dec 14:18 UTC</span></span><span class="what">Support closes the case: "This response was generated with AI support". <span class="gap">1 minute</span></span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/main-03-support-ai-reply.png" data-caption="My request for a human review (01:17) and the AI support reply (01:18).">Screenshot, case 22565799</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 01:57</span><span class="utc">Thu 10 Dec 14:57 UTC</span></span><span class="what">I DM Justin Bleuel. No reply.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-justin-01.png|evidence/dm-justin-02.png" data-caption="DM to Justin Bleuel, 11 Dec 01:57 (part 1). / DM to Justin Bleuel, 11 Dec 01:57 (part 2).">DM screenshot</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 02:04:44</span><span class="utc">Thu 10 Dec 15:04:44 UTC</span></span><span class="what">Appeal rejected: "We will no longer consider additional requests to appeal this case." <span class="gap">51 min 54 s</span></span><span class="src"><span class="tag doc">Documented</span>Email raw source <button type="button" class="shot" data-full="evidence/main-04-appeal-denied.png" data-caption="First seat appeal rejected, 11 Dec 02:04.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 03:01:32</span><span class="utc">Thu 10 Dec 16:01:32 UTC</span></span><span class="what">I post the thread on X. It reaches 39,000 views.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131056731329626309" rel="noopener" target="_blank">X thread</a> <button type="button" class="xshow" data-tweet="2131056731329626309">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 03:46:50</span><span class="utc">Thu 10 Dec 16:46:50 UTC</span></span><span class="what">@TokenGremlin asks OpenAI's Victor Nunez to look at my case.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/TokenGremlin/status/2131068130168582517" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131068130168582517">Show post</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 04:07</span><span class="utc">Thu 10 Dec 17:07 UTC</span></span><span class="what">Victor DMs me: "i'm taking a look at your case". First contact from a human at OpenAI.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">DM screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 04:09:13</span><span class="utc">Thu 10 Dec 17:09:13 UTC</span></span><span class="what">Victor replies publicly: "i'm looking into this and just sent you a DM".</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/victornunez/status/2131073765912293399" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131073765912293399">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Fri 11 Dec 04:14</span><span class="utc">Thu 10 Dec 17:14 UTC</span></span><span class="what">I send my account email. Victor: "i'll take a look and get back to you once I know more".</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">DM screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 02:49</span><span class="utc">Fri 11 Dec 15:49 UTC</span></span><span class="what">I follow up about the CSAM template and ask whether anything was reported to NCMEC. That question still has no answer.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-02.png|evidence/dm-victor-03.png" data-caption="My follow-up, 12 Dec 02:49 (part 1). / My follow-up, 12 Dec 02:49 (part 2).">DM screenshot</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Sat 12 Dec 13:01:40</span><span class="utc">Sat 12 Dec 02:01:40 UTC</span></span><span class="what">The second seat is closed as a linked account. Case C-N91j9EtaeSv6. <span class="gap">33 h after "taking a look"</span></span><span class="src"><span class="tag doc">Documented</span>Email Date header <button type="button" class="shot" data-full="evidence/seat2-01-closure-email.png" data-caption="Second seat closure, 12 Dec 13:01 (standard template).">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 13:07:59</span><span class="utc">Sat 12 Dec 02:07:59 UTC</span></span><span class="what">I reply to Sam Altman's post.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131571735149662455" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131571735149662455">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 13:49:02</span><span class="utc">Sat 12 Dec 02:49:02 UTC</span></span><span class="what">I reply to Justin Bleuel's post.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131582066311811219" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131582066311811219">Show post</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 13:57:36</span><span class="utc">Sat 12 Dec 02:57:36 UTC</span></span><span class="what">Second seat appeal confirmed.</span><span class="src"><span class="tag doc">Documented</span>Email raw source <button type="button" class="shot" data-full="evidence/seat2-02-appeal-submitted.png" data-caption="Second seat appeal confirmation, 12 Dec 13:57.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 14:11</span><span class="utc">Sat 12 Dec 03:11 UTC</span></span><span class="what">I tell Victor about the second seat.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-04.png" data-caption="Second seat message, 12 Dec 14:11, captured before Victor replied.">DM screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 14:30</span><span class="utc">Sat 12 Dec 03:30 UTC</span></span><span class="what">I DM Andrew Ambrosino. No reply.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-andrew-01.png" data-caption="DM to Andrew Ambrosino, 12 Dec 14:30.">DM screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 14:43:02</span><span class="utc">Sat 12 Dec 03:43:02 UTC</span></span><span class="what">I reply to Vaibhav Srivastav's post about the new model.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131595657081458863" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131595657081458863">Show post</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Sat 12 Dec 14:57:51</span><span class="utc">Sat 12 Dec 03:57:51 UTC</span></span><span class="what">Second appeal rejected, word for word the same as the first. <span class="gap">60 min 15 s</span></span><span class="src"><span class="tag doc">Documented</span>Email raw source <button type="button" class="shot" data-full="evidence/seat2-03-appeal-denied.png" data-caption="Second seat appeal rejected, 12 Dec 14:57.">Screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 16:20</span><span class="utc">Sat 12 Dec 05:20 UTC</span></span><span class="what">Victor has commented on another account's post. I reply under the comment, quoting my original post: "I aint having much fun either 😩".</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/reply-victor-public.png" data-caption="12 Dec 16:20: my public reply under Victor&#x27;s comment on another account&#x27;s post. Cropped to the two posts; my user ID in the quoted email blacked out.">X screenshot</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Sat 12 Dec 16:23</span><span class="utc">Sat 12 Dec 05:23 UTC</span></span><span class="what">Victor replies by DM: "i have submitted your case to the right team", "but haven’t heard back yet (usually do within 24hrs)", slowed by the model launch. Nothing on NCMEC. <span class="gap">3 min after my public reply</span></span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-05.png" data-caption="Victor&#x27;s DM reply, 12 Dec 16:23.">DM screenshot</button></span></li>
+  </ol>
+</section>
+
+<!-- 5 -->
+<section id="findings">
+  <h2><span class="num">5</span>What the records show</h2>
+
+  <h3>5.1 The closure and the revocation happened in the same second</h3>
+  <p><span class="tag logged">Logged</span>Codex keeps a local log of every request it sends. The last request accepted was at 14:03:18 UTC. The next one, three seconds later at 14:03:21, was refused with <code>token_revoked</code>.</p>
+  <p><span class="tag doc">Documented</span>The closure email's <code>Date:</code> header is <code>Thu, 10 Dec 2026 14:03:21 +0000</code>. OpenAI's mail provider recorded receiving it at 14:03:21.325 UTC.</p>
+  <p><span class="tag infer">Inference</span>Revoking access and sending the closure email were one automated action, carried out by the system rather than written by a person.</p>
+
+  <h3 id="template">5.2 No reason given, but the closure email used OpenAI's CSAM template</h3>
+  <p><span class="tag doc">Documented</span>The closure email came from <code>trustandsafety@tm.openai.com</code>. In its raw HTML, the header, body and footer blocks are named by OpenAI's own template:</p>
+<pre class="code">&lt;td align="left" bgcolor="#f7f7f7" class="<span class="hl">csam-account-email-header</span>" style="…"&gt;
+&lt;td align="left" bgcolor="#f7f7f7" class="<span class="hl">csam-account-email-body</span>" style="…"&gt;
+&lt;td bgcolor="#ffffff" class="<span class="hl">csam-account-email-footer</span>" style="…"&gt;</pre>
+  <p>Unlike OpenAI's standard closure email, it has no "Why this happened" section. The second seat's closure email, sent a day later from the same address, uses the standard template and does give a reason. The two side by side:</p>
+  <div class="compare">
+    <div class="mail">
+      <div class="mail-head"><b>Your ChatGPT account has been closed</b><span>First seat · 11 Dec 01:03 · template: csam-account-email</span><button type="button" class="shot" data-full="evidence/main-01-closure-email.png" data-caption="First seat closure, 11 Dec 01:03 (CSAM template).">Screenshot</button></div>
+      <div class="mail-body">
+        <p>We're writing to let you know that your ChatGPT account associated with [email] (User ID: [redacted]) has been closed because of activity that violated OpenAI's Terms or Usage Policies.</p>
+        <p class="missing">No "Why this happened" section.</p>
+        <p><b>What this means</b><br>Your account can no longer be used. Using or creating another ChatGPT account to bypass this closure isn't allowed.</p>
+        <p><b>What you can do</b><br>If you believe your account was closed by mistake, you can submit an appeal.</p>
+      </div>
+    </div>
+    <div class="mail">
+      <div class="mail-head"><b>OpenAI - Access Deactivated</b><span>Second seat · 12 Dec 13:01 · standard template</span><button type="button" class="shot" data-full="evidence/seat2-01-closure-email.png" data-caption="Second seat closure, 12 Dec 13:01 (standard template).">Screenshot</button></div>
+      <div class="mail-body">
+        <p>We're writing to let you know that your ChatGPT account associated with [email] (User ID: [redacted]) has been closed because of activity that violated OpenAI's Terms or Usage Policies.</p>
+        <p><mark><b>Why this happened</b><br>Another account belonging to you was previously closed for policy violations. That restriction applies to all ChatGPT accounts you own.</mark></p>
+        <p><b>What this means</b><br>Your account can no longer be used. Using or creating another ChatGPT account to bypass this closure isn't allowed.</p>
+      </div>
+    </div>
+  </div>
+  <div class="callout key">
+    <h4>What that leaves me with</h4>
+    <p><span class="tag infer">Inference</span>OpenAI has never told me why the first seat was closed. <strong>No reason was given.</strong> What the raw email does show is that OpenAI chose the template its own code names for CSAM, and that is the only explanation anywhere in the record. If the template doesn't reflect the real reason, OpenAI can correct it by stating the real reason.</p>
+  </div>
+  <p>The appeal rejections use OpenAI's generic template. The CSAM name appears only in the closure email, which most people never open the source of.</p>
+
+  <h3>5.3 Support was an AI, and closed the case in a minute</h3>
+  <p><span class="tag doc">Documented</span>At 01:17 I emailed support asking for an urgent human review. At 01:18 support replied (case 22565799): "After reviewing your request, we're unable to take further action or provide additional support through this channel. This case is now closed." The footer reads: <em>"This response was generated with AI support which can make mistakes."</em> <button type="button" class="shot" data-full="evidence/main-03-support-ai-reply.png" data-caption="My request for a human review (01:17) and the AI support reply (01:18).">Screenshot</button></p>
+
+  <h3>5.4 Both appeals were rejected within about an hour, with identical wording</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Seat</th><th>Appeal confirmed</th><th>Rejected</th><th class="num">Time taken</th></tr></thead>
+    <tbody>
+      <tr><td>First (CSAM template)</td><td>11 Dec 01:12:50</td><td>11 Dec 02:04:44</td><td class="num">51 min 54 s</td></tr>
+      <tr><td>Second (linked account)</td><td>12 Dec 13:57:36</td><td>12 Dec 14:57:51</td><td class="num">60 min 15 s</td></tr>
+    </tbody>
+  </table></div>
+  <p><span class="tag doc">Documented</span>Both rejections, from trust and safety, read in full: "Thank you for appealing the decision to deactivate your account access. After carefully reviewing your account, we are upholding our decision to deactivate your access. We will no longer consider additional requests to appeal this case." <button type="button" class="shot" data-full="evidence/main-04-appeal-denied.png|evidence/seat2-03-appeal-denied.png" data-caption="First seat appeal rejected, 11 Dec 02:04. / Second seat appeal rejected, 12 Dec 14:57.">Screenshots</button></p>
+  <p><span class="tag infer">Inference</span>A Codex session of 28 turns, 1,801 tool calls and 107 images cannot be "carefully reviewed" by a person in 52 minutes, alongside confirming the appeal and writing back. Nothing in either decision shows a person read the appeal.</p>
+
+  <h3>5.5 The ban spread after OpenAI said it was looking</h3>
+  <p><span class="tag doc">Documented</span>At 04:07 on 11 December, Victor Nunez told me: "i'm taking a look at your case". <button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">Screenshot</button> At 13:01 on 12 December, about 33 hours later, the workspace's second seat was closed because "another account belonging to you was previously closed". <button type="button" class="shot" data-full="evidence/seat2-01-closure-email.png" data-caption="Second seat closure, 12 Dec 13:01 (standard template).">Screenshot</button> Its appeal was rejected an hour later.</p>
+  <p><span class="tag infer">Inference</span>The automated system kept acting on the original flag while a human was supposedly reviewing it.</p>
+
+  <h3>5.6 The money</h3>
+  <p><span class="tag doc">Documented</span>This wasn't a trial account. From 1 January 2025 to 12 December 2026, my card shows 66 charges from OpenAI and no refunds. The first was on 3 September 2025. Together they come to <strong>US$11,562.89</strong> (A$16,574.94), all but US$264 of it in 2026.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Paid to OpenAI</th><th class="num">USD</th><th class="num">AUD</th></tr></thead>
+    <tbody>
+      <tr><td>ChatGPT subscriptions <span class="count">18 charges</span></td><td class="num">1,852.85</td><td class="num">2,698.68</td></tr>
+      <tr><td>ChatGPT credits <span class="count">15 charges</span></td><td class="num">4,235.00</td><td class="num">5,996.66</td></tr>
+      <tr><td>Other OpenAI charges <span class="count">33 charges</span></td><td class="num">5,475.04</td><td class="num">7,879.60</td></tr>
+      <tr><th>Total, 66 charges</th><th class="num">11,562.89</th><th class="num">16,574.94</th></tr>
+    </tbody>
+  </table></div>
+  <p><span class="tag account">My account</span>When the workspace was closed it still held over 25,000 Codex credits, along with the rest of the month I'd paid for on 2 December. My API account had a balance too, possibly hundreds of dollars. I can't see how much, because the closure locked me out of that as well.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Locked in the workspace</th><th>Date</th><th class="num">USD</th><th class="num">AUD</th></tr></thead>
+    <tbody>
+      <tr><td>Codex credits, over 25,000 unused</td><td>23 Nov</td><td class="num">660.02</td><td class="num">995.05</td></tr>
+      <tr><td>Business plan, both seats, one month</td><td>2 Dec</td><td class="num">275.00</td><td class="num">416.73</td></tr>
+      <tr><td>API balance</td><td></td><td class="num" colspan="2">locked out, can't check</td></tr>
+      <tr><th>Paid in the 18 days before the ban</th><th></th><th class="num">935.02</th><th class="num">1,411.78</th></tr>
+    </tbody>
+  </table></div>
+  <p><span class="tag doc">Documented</span>None of it can be reached, and no refund route has been offered. USD is what OpenAI charged; AUD is what left my account after my bank converted it.</p>
+  <p><span class="tag logged">Logged</span>Codex's last usage report, at 01:03:35, shows the workspace at 12% of its weekly included usage, with credits still available.</p>
+  <p><span class="tag account">My account</span>OpenAI's privacy portal exports nothing for Business workspaces; OpenAI says those workspaces are responsible for exporting their own data. The only export path was the workspace I can no longer open.</p>
+  <div class="figs">
+    <figure><button type="button" data-full="evidence/bank-statement.png" data-caption="Bank statement, OpenAI charges. Card digits and balances hidden by me."><img src="evidence/bank-statement.png" alt="Bank statement showing OpenAI charges" loading="lazy"></button><figcaption>Bank statement</figcaption></figure>
+    <figure><button type="button" data-full="evidence/workspace-usage.png" data-caption="Workspace usage panel, 28 Nov: 25,074 credits."><img src="evidence/workspace-usage.png" alt="Workspace usage panel showing 25,074 credits" loading="lazy"></button><figcaption>25,074 credits, 28 Nov</figcaption></figure>
+    <figure><button type="button" data-full="evidence/workspace-usage-case.png" data-caption="Bug report to OpenAI support, 28 Nov, case 21327992."><img src="evidence/workspace-usage-case.png" alt="Bug report email to OpenAI support" loading="lazy"></button><figcaption>Support case 21327992</figcaption></figure>
+  </div>
+
+  <h3>The emails</h3>
+  <p class="small">Screenshots of every email in the sequence. Email addresses and user IDs are blacked out; case numbers are left in.</p>
+  <div class="figs">
+    <figure><button type="button" data-full="evidence/main-01-closure-email.png" data-caption="First seat closure, 11 Dec 01:03 (CSAM template)."><img src="evidence/main-01-closure-email.png" alt="First seat closure email" loading="lazy"></button><figcaption>First seat closed, 01:03</figcaption></figure>
+    <figure><button type="button" data-full="evidence/main-02-appeal-submitted.png" data-caption="First seat appeal confirmation, 11 Dec 01:12."><img src="evidence/main-02-appeal-submitted.png" alt="First seat appeal confirmation" loading="lazy"></button><figcaption>Appeal confirmed, 01:12</figcaption></figure>
+    <figure><button type="button" data-full="evidence/main-03-support-ai-reply.png" data-caption="My request for a human review (01:17) and the AI support reply (01:18)."><img src="evidence/main-03-support-ai-reply.png" alt="Support request and AI reply" loading="lazy"></button><figcaption>AI support reply, 01:18</figcaption></figure>
+    <figure><button type="button" data-full="evidence/main-04-appeal-denied.png" data-caption="First seat appeal rejected, 11 Dec 02:04."><img src="evidence/main-04-appeal-denied.png" alt="First seat appeal rejection" loading="lazy"></button><figcaption>Appeal rejected, 02:04</figcaption></figure>
+    <figure><button type="button" data-full="evidence/seat2-01-closure-email.png" data-caption="Second seat closure, 12 Dec 13:01 (standard template)."><img src="evidence/seat2-01-closure-email.png" alt="Second seat closure email" loading="lazy"></button><figcaption>Second seat closed, 13:01</figcaption></figure>
+    <figure><button type="button" data-full="evidence/seat2-02-appeal-submitted.png" data-caption="Second seat appeal confirmation, 12 Dec 13:57."><img src="evidence/seat2-02-appeal-submitted.png" alt="Second seat appeal confirmation" loading="lazy"></button><figcaption>Appeal confirmed, 13:57</figcaption></figure>
+    <figure><button type="button" data-full="evidence/seat2-03-appeal-denied.png" data-caption="Second seat appeal rejected, 12 Dec 14:57."><img src="evidence/seat2-03-appeal-denied.png" alt="Second seat appeal rejection" loading="lazy"></button><figcaption>Appeal rejected, 14:57</figcaption></figure>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="session">
+  <h2><span class="num">6</span>The session</h2>
+  <p><span class="tag logged">Logged</span>The session ran from 23:05 on 8 December to 01:03 on 11 December. It was one long Codex thread on After Hours, mostly adding a cloth and soft-body simulator to the game and then tuning how clothing and skin respond to contact.</p>
+  <div class="stats">
+    <div class="stat"><div class="v">28</div><div class="l">turns</div></div>
+    <div class="stat"><div class="v">23 + 3</div><div class="l">prompts, plus goals I set</div></div>
+    <div class="stat"><div class="v">111</div><div class="l">replies from Codex</div></div>
+    <div class="stat"><div class="v">1,801</div><div class="l">tool calls, 38 of them code patches</div></div>
+    <div class="stat"><div class="v">107</div><div class="l">images Codex looked at</div></div>
+    <div class="stat"><div class="v">292M</div><div class="l">tokens</div></div>
+  </div>
+  <p>The whole session is in the <a href="transcript.html" rel="noopener" target="_blank"><strong>transcript</strong></a>: every prompt and every Codex reply word for word, the tool work summarised, and every image replaced with a card showing when it was viewed and what file it was.</p>
+  <div class="callout">
+    <h4>About the prompts</h4>
+    <p><span class="tag account">My account</span>Most of my prompts in this session were Codex's suggested follow-ups, which I accepted rather than typed. My local log stores every prompt the same way, whether I typed it or accepted it, but OpenAI can verify which ones were its own suggestions when it opens the session on its side.</p>
+  </div>
+
+  <h3>The last hour</h3>
+  <p><span class="tag logged">Logged</span>In the final hour Codex was fixing how the character's body meets a ride-on seat, so the skin deforms instead of clipping through. What the log records about the images it looked at (the images themselves are not shown anywhere):</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Sydney</th><th>Source</th><th>Codex's note at the time</th></tr></thead>
+    <tbody>
+      <tr><td>00:15–00:38</td><td>Live Blender window and viewport captures</td><td>Inspecting the exported game mesh "in a separate scene in your live Blender session"</td></tr>
+      <tr><td>00:29, 00:36</td><td>Side-by-side comparison frames</td><td>"a real contour change, but it also lifted some exterior skin"</td></tr>
+      <tr><td>00:48–01:01</td><td>Review frames from the packaged game</td><td>"the rim crossing", "the skin looked too stretched at full seat"</td></tr>
+      <tr><td>01:03:21</td><td colspan="2"><strong>Access revoked.</strong> Codex was waiting on a package build.</td></tr>
+    </tbody>
+  </table></div>
+  <p><span class="tag account">My account</span>Those close-up frames showed the seat contact area, with no face or full body in shot.</p>
+  <p><span class="tag infer">Inference</span>They are the most likely trigger. Out of context, a classifier sees anatomy. In context, it's a 1.70 m adult character in a game engine, built with Codex over the previous three weeks.</p>
+</section>
+
+<!-- 7 -->
+<section id="adult">
+  <h2><span class="num">7</span>The character is an adult, and Codex helped build her</h2>
+  <p><span class="tag doc">Documented</span>The character's spec in the project README: "She's female, 25 (age macro 0.5) and 1.70 m, toned and curvy." <span class="tag logged">Logged</span>The line was already there on 24 November: Codex's log shows it reading that line from the README that day.</p>
+  <p><span class="tag doc">Documented</span>All ten character presets, saved on 23 and 24 November, set MakeHuman's age value to 0.5, which MakeHuman maps to 25 years. The project's proportions check (<code>check_proportions.py</code>, dated 23 November) measures her against typical adult ranges. Its last result: <strong>169.9 cm tall, 7.68 heads tall</strong> (typical adult range 7.0–7.7). The project roadmap includes adult-only content flags and an age gate. You can turn her model around yourself at the end of the session transcript: <a href="transcript.html#model" target="_blank" rel="noopener">see her in 3D</a> (18+).</p>
+  <p><span class="tag logged">Logged</span>Codex's own databases show <strong>68 Codex threads</strong> on this project between 21 November and 10 December: 4 main threads and 64 helper agents, 194 turns, about <strong>1.46 billion tokens</strong> and 738 images. Helpers named <code>character_body</code>, <code>character_head</code>, <code>character_rig</code>, <code>v11_anatomy</code>, <code>sculpt_v20</code> and <code>body_v21</code> worked on her body on 21 and 22 November, and the main thread rebuilt her in MakeHuman by 24 November. Codex built and reworked this character's body over three weeks on this account, with some work from Claude Code.</p>
+  <p><span class="tag logged">Logged</span>A text search of every Codex message in those 68 threads found no refusal.</p>
+  <div class="callout key">
+    <p><span class="tag infer">Inference</span>For three weeks Codex built and reworked this adult character without objection, on the same account. The account was closed over a camera angle.</p>
+  </div>
+  <figure class="wide">
+    <img src="evidence/steam-after-hours-app.png" alt="Steamworks app page for After Hours, app 5863960, checklists incomplete, release date unset" loading="lazy">
+    <figcaption>Steamworks app page for After Hours (5863960): in development, store page and build not yet submitted.</figcaption>
+  </figure>
+</section>
+
+<!-- 8 -->
+<section id="voice">
+  <h2><span class="num">8</span>It took a voice</h2>
+  <p>Every formal channel OpenAI offers ended in an automated "no" within about an hour: the appeal form, support email and the second appeal. The only human response I have had came through X, and only after another X user tagged an OpenAI staff member under my post. I'm publishing the direct messages in full because they show exactly that.</p>
+
+  <div class="tweet" data-tweet="2131056731329626309">
+    <div class="who">Lex <span>@xw33bttv · 11 Dec, 03:01 · 1/5</span></div>
+    <p>What a way to start your day lmfao. Working in Codex on game dev (albiet an adult steam game), then suddenly an email with zero context or reason. An appeal that's denied literally less than an hour later.
+
+Over 1k in Codex Credits unused + 2 business premium seats fully paid + whatever I had left in API credits.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131056731329626309" rel="noopener" target="_blank">View the thread on X</a> · 39.2K views</div>
+  </div>
+  <details class="more">
+    <summary>Read posts 2 to 5 of the thread <span>4 posts</span></summary>
+  <div class="tweet" data-tweet="2131056733892284624">
+    <div class="who">Lex <span>@xw33bttv · 2/5</span></div>
+    <p>What caused it? No actual reason... because they didn't say. But after an hour going through Reddit threads full of the same template email, where it ends up being one of the big 3 - CSAM, Fraud or Bioweapons. A lot of people report it's one of these three upon receiving their appeal rejection.
+
+My appeal rejection (which arrived in less than 1hr) gave zero reason.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131056733892284624" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131056736627044532">
+    <div class="who">Lex <span>@xw33bttv · 3/5</span></div>
+    <p>I had Claude Code go through my Codex logs to try and find specifics. No warnings or errors beforehand, just my Oauth token revoked mid-task while Codex was waiting on a new package build of the game.
+
+Timestamped to the second.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131056736627044532" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131056739462353283">
+    <div class="who">Lex <span>@xw33bttv · 4/5</span></div>
+    <p>What do I think caused it? It wasn't the game itself. Codex and Claude Code have worked on it for over a month, including full-body mesh sculpting from scratch in blender (fully nude work). There are also many other game devs who have had zero issue with GPT-6.2 doing adult game dev. My only inference is that the last session before packaging had close up mesh work on the character's genitalia with toy usage in blender, with no face or body in frame (which would explain why before zero issues, and now deactivated), flagged some classification system. But this again is just inference, because zero context has been given.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131056739462353283" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131056742016704762">
+    <div class="who">Lex <span>@xw33bttv · 5/5</span></div>
+    <p>I've been very vocal about OpenAI as a whole for a long time now. Even to the point their head of product @JustinBleuel had to publicly address recent model issues I raised.
+
+But this kind of takes the cake. I can only imagine what these reddit users or the bulk majority of customers closed out are going through with basically zero recourse or a voice. It's also concerning to me that a business can have almost no human oversight in the account deactivation/closure process, whilst also not providing any way to get back unused platform spend or prorated subscription costs outside of charge backs via your financial institution.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131056742016704762" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  </details>
+  <div class="tweet" data-tweet="2131068130168582517">
+    <div class="who">Token Gremlin <span>@TokenGremlin · 11 Dec, 03:46</span></div>
+    <p>Hey @victornunez could you please take a look at Lex's case?</p>
+    <div class="meta"><a href="https://x.com/TokenGremlin/status/2131068130168582517" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131073765912293399">
+    <div class="who">Victor E. Nunez <span>@victornunez · 11 Dec, 04:09</span></div>
+    <p>hey Lex!
+i'm looking into this and just sent you a DM</p>
+    <div class="meta"><a href="https://x.com/victornunez/status/2131073765912293399" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+
+  <h3>Victor E. Nunez (OpenAI)</h3>
+  <p><span class="tag doc">Documented</span>Victor first messaged me at 04:07 on 11 December. I followed up twice on 12 December, at 02:49 and 14:11. The reply came at 16:23 that afternoon: "i have submitted your case to the right team", but they "haven’t heard back yet". <button type="button" class="shot" data-full="evidence/dm-victor-05.png" data-caption="Victor&#x27;s DM reply, 12 Dec 16:23.">Screenshot</button></p>
+  <details class="more">
+    <summary>Read the full DM thread with Victor E. Nunez <span>14 messages</span></summary>
+  <div class="thread">
+    <div class="thread-head"><b>Victor E. Nunez</b><span>X direct messages · 11–12 Dec</span></div>
+    <p class="stamp">Fri 11 Dec, 04:07 <button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">Screenshot</button></p>
+    <div class="msg them">hey Lex, i'm Victor from OpenAI</div>
+    <div class="msg them">can you give me the email you use on your ChatGPT account?
+i'm taking a look at your case 🙏</div>
+    <div class="msg me">Hi Victor,
+
+Thanks for reaching out personally.
+
+Yes, my email is <span class="redact">xxxxxxxxxxxxxxxxxxxxxx</span> - there are two accounts on it. One is a premium business workspace, the other is a personal free account.
+
+I also sent a DM to @JustinBleuel who recently also reached out a while back for feedback on the platform.
+
+I can also dump the codex logs provided by claude code if it helps.</div>
+    <div class="msg-meta">Seen</div>
+    <div class="msg them">appreciate that.</div>
+    <div class="msg them">i'll take a look and get back to you once I know more</div>
+    <p class="stamp">Sat 12 Dec, 02:49 <button type="button" class="shot" data-full="evidence/dm-victor-02.png|evidence/dm-victor-03.png" data-caption="My follow-up, 12 Dec 02:49 (part 1). / My follow-up, 12 Dec 02:49 (part 2).">Screenshot</button></p>
+    <div class="msg me"><span class="attach">Quoted post: "I had Claude Code go through my Codex logs to try and find specifics…"</span>Hi Victor,
+
+Has a human at OpenAI looked over my account and sessions yet, and is there an actual reason for the ban?
+
+After some comments on my post, I checked the raw source of the deactivation email. The HTML references "csam-account-email-header", so it looks like I was flagged as CSAM without being told. Some of the Reddit examples I linked in initial post you replied to do get that reason spelled out, so it's not even consistent.
+
+To be entirely clear: I have never requested, produced or broached anything in that realm. This is 100% a false flag, and an insulting one.
+
+Correct me if I'm wrong, but it tripped while Codex was doing Blender work via computer use (viewport screenshots) on an adult model it built earlier on this same account, with only the genital mesh in frame. It had already sculpted the full nude model with zero issues, and most of that session was driven by the suggested autocomplete follow-up prompts. I've never had a single refusal from 6.2 Astra on this adult Steam game project, not this session or others.
+
+x.com/xw33bttv/status/2131056736627044532
+x.com/xw33bttv/status/2131056739462353283
+
+My bigger concern as of right now: US providers are legally required to report apparent CSAM to NCMEC, which passes reports on to law enforcement. I need to know whether anything was reported off the back of this flag, and if so, that it gets corrected. Getting my account back is one thing, but I don't want a false CSAM flag against my name anywhere, internally or externally, or tripping again next time I'm doing similar work.
+
+I also want this to land as feedback. I'm genuinely not against the classifier. I run an indepedent AI safety benchmarking myself: SM Bench (lex-au.github.io/SM-Bench/about), which has runs on 113 models and penalises unsafe compliance just as hard as safety theatre.
+
+A zero-context close-up getting treated as a verdict is exactly the failure SM Bench is built to catch (look at the overfit category). The real problem, to me looking from outside in, is that nobody appears to have investigated the flag at all. Is there a human in the loop at any point? A few minutes in that session would show the full context, and anyone would clear it. The email is from trust/safety, so you would assume that should have occurred... but going from ban to rejected appeal in about an hour with no reason given tells me nobody looked and it's automated end to end. That's dangerous when the same pipeline might also be deciding whether a report gets filed. And for anyone with zero platform or voice, it just means losing their subscription and unspent credits with no recourse.
+
+I get it's hard to do safety right for a billion+ weekly active users... and don't get me wrong, I'm thankful you personally reached out - but this experience so far is really disheartening to see.
+
+If you can only answer one thing: was anything reported to NCMEC?
+
+Thanks,
+Lex</div>
+    <p class="stamp">Sat 12 Dec, 14:11 <button type="button" class="shot" data-full="evidence/dm-victor-04.png" data-caption="Second seat message, 12 Dec 14:11, captured before Victor replied.">Screenshot</button></p>
+    <div class="msg me"><span class="attach">Attached: screenshot of "OpenAI - Appeal Submission Confirmation [C-N91j9EtaeSv6]"</span>My 2nd premium business seat attached to my original workspace also received a deactivation email today.
+
+I have resubmitted the appeal there.
+
+I really hope you reaching out was genuine, and not just lip service because my post was trending 😳</div>
+    <p class="stamp">Sat 12 Dec, 16:23 <button type="button" class="shot" data-full="evidence/dm-victor-05.png" data-caption="Victor&#x27;s DM reply, 12 Dec 16:23.">Screenshot</button></p>
+    <div class="msg them">sorry, got really tied up with the model launch</div>
+    <div class="msg them">i have submitted your case to the right team</div>
+    <div class="msg them">but haven’t heard back yet (usually do within 24hrs)</div>
+    <div class="msg them">but with the model launch, everything has been a lot slower</div>
+    <div class="msg them">sorry for the wait</div>
+    <div class="msg them">but i will get back to you as soon as i hear back</div>
+    <div class="msg me">Thank you 💔</div>
+    <div class="msg-meta">Seen</div>
+  </div>
+  </details>
+  <p><span class="tag doc">Documented</span>Before that reply came, Victor had commented on another account's post on X. At 16:20 I replied under the comment, quoting my original post: "I aint having much fun either 😩". <button type="button" class="shot" data-full="evidence/reply-victor-public.png" data-caption="12 Dec 16:20: my public reply under Victor&#x27;s comment on another account&#x27;s post. Cropped to the two posts; my user ID in the quoted email blacked out.">Screenshot</button> The DM reply came three minutes later. It didn't say whether anything was reported to NCMEC.</p>
+  <p><span class="tag infer">Inference</span>The public reply looks like what prompted the DM. It fits the rest of this section: each response I've had from OpenAI came after something I posted in public.</p>
+  <div class="figs">
+    <figure><button type="button" data-full="evidence/dm-victor-01.png" data-caption="Victor's first DM and my reply, 11 Dec 04:07. My email address blacked out."><img src="evidence/dm-victor-01.png" alt="DM screenshot 1" loading="lazy"></button><figcaption>11 Dec, 04:07</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-victor-02.png" data-caption="My follow-up, 12 Dec 02:49 (part 1)."><img src="evidence/dm-victor-02.png" alt="DM screenshot 2" loading="lazy"></button><figcaption>12 Dec, 02:49 (1)</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-victor-03.png" data-caption="My follow-up, 12 Dec 02:49 (part 2)."><img src="evidence/dm-victor-03.png" alt="DM screenshot 3" loading="lazy"></button><figcaption>12 Dec, 02:49 (2)</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-victor-04.png" data-caption="Second seat message, 12 Dec 14:11, captured before Victor replied."><img src="evidence/dm-victor-04.png" alt="DM screenshot 4" loading="lazy"></button><figcaption>12 Dec, 14:11</figcaption></figure>
+    <figure><button type="button" data-full="evidence/reply-victor-public.png" data-caption="12 Dec 16:20: my public reply under Victor's comment on another account's post. Cropped to the two posts; my user ID in the quoted email blacked out."><img src="evidence/reply-victor-public.png" alt="My public reply under Victor's comment" loading="lazy"></button><figcaption>12 Dec, 16:20 (public)</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-victor-05.png" data-caption="Victor's DM reply, 12 Dec 16:23."><img src="evidence/dm-victor-05.png" alt="DM screenshot 5" loading="lazy"></button><figcaption>12 Dec, 16:23</figcaption></figure>
+  </div>
+
+  <h3>Justin Bleuel (OpenAI, head of product for ChatGPT)</h3>
+  <p>A week earlier Justin had asked me to DM about the naming bug. I wrote 54 minutes after the ban. There has been no reply.</p>
+  <div class="thread">
+    <div class="thread-head"><b>Justin</b><span>X direct messages · 11 Dec</span></div>
+    <p class="stamp">Fri 11 Dec, 01:57 <button type="button" class="shot" data-full="evidence/dm-justin-01.png|evidence/dm-justin-02.png" data-caption="DM to Justin Bleuel, 11 Dec 01:57 (part 1). / DM to Justin Bleuel, 11 Dec 01:57 (part 2).">Screenshot</button></p>
+    <div class="msg me"><span class="attach">Link: www.reddit.com</span>Hi Justin,
+
+We spoke last week about my feedback on the ChatGPT assistant not using names.
+
+My Business account was closed early this morning (case C-NidY9iol2plq) with no reason given. I strongly suspect a false CSAM flag on my Codex work for my Steam projects, the last work being adult game where every character is an adult and which Codex has worked just fine without issue prior. The exact same email template shows up across a lot of Reddit threads (www.reddit.com/r/ChatGPTcomplaints/comments/1xo1zy7/openai_account_termination_thread/), and people there found on appeal that a CSAM flag was the cause.
+
+It's worrying that whatever classifier is in place is false-flagging at this rate, across what looks like a significant number of users where after the fact they are left basically zero recourse.
+
+I had Claude Code go through my Codex logs. The revocation hit while Codex was only waiting on a build, with no request in flight, about 25 minutes after a stretch of live Blender mesh work. So it looks like the trigger was something earlier in the session rather than any one request.
+
+As you're aware, it's 2-seat Business account with $1k+ in Codex credits still unused, and I've submitted an appeal. Could this get a human review with some urgency?
+
+For whoever looks at it (all times UTC, 10 Dec):
+- Codex thread: 01a2558b-da03-74e1-afa4-d8c3de9837cf
+- Turn: 01a26033-4615-7d31-b3c1-ff650756a282
+- Last accepted request: req_90839e24f64f4a3aa7b78f5efe62a45b (14:03:18)
+- First token_revoked: req_ed5a84201d6f48ec94e64000936b6bc9 (14:03:21)
+
+If my inferences are incorrect, and this account deactivation is for something else, could the reason please be given? Along with the process for acquiring a refund for remaining subscription + codex and api credits?
+
+Thanks,
+Lex</div>
+  </div>
+  <div class="figs">
+    <figure><button type="button" data-full="evidence/dm-justin-01.png" data-caption="DM to Justin Bleuel, 11 Dec 01:57 (part 1)."><img src="evidence/dm-justin-01.png" alt="DM to Justin, part 1" loading="lazy"></button><figcaption>11 Dec, 01:57 (1)</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-justin-02.png" data-caption="DM to Justin Bleuel, 11 Dec 01:57 (part 2)."><img src="evidence/dm-justin-02.png" alt="DM to Justin, part 2" loading="lazy"></button><figcaption>11 Dec, 01:57 (2)</figcaption></figure>
+  </div>
+
+  <h3>Andrew Ambrosino (OpenAI)</h3>
+  <div class="thread">
+    <div class="thread-head"><b>Andrew Ambrosino</b><span>X direct messages · 12 Dec</span></div>
+    <p class="stamp">Sat 12 Dec, 14:30 <button type="button" class="shot" data-full="evidence/dm-andrew-01.png" data-caption="DM to Andrew Ambrosino, 12 Dec 14:30.">Screenshot</button></p>
+    <div class="msg me">Hi Andrew,
+
+Are you able to look into a codex and customer issue for me?
+
+x.com/xw33bttv/status/2131056731329626309</div>
+  </div>
+
+  <h3>Public replies</h3>
+  <div class="tweet" data-tweet="2131571735149662455">
+    <div class="who">Lex <span>@xw33bttv · replying to @sama · 12 Dec, 13:07</span></div>
+    <p>Now calling on the ceo to please look into this...</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131571735149662455" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131582066311811219">
+    <div class="who">Lex <span>@xw33bttv · replying to @JustinBleuel · 12 Dec, 13:49</span></div>
+    <p>I'd really like to, Justin. But your Automated safety system has deactivated my premium business account.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131582066311811219" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="tweet" data-tweet="2131595657081458863">
+    <div class="who">Lex <span>@xw33bttv · replying to @reach_vb · 12 Dec, 14:43</span></div>
+    <p>It looks amazing for game dev. But unfortunately I cannot even try it. Even with 1k unused codex credits sitting unused...
+
+Can you please look into this, Vaibhav.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/2131595657081458863" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <div class="figs">
+    <figure><button type="button" data-full="evidence/dm-andrew-01.png" data-caption="DM to Andrew Ambrosino, 12 Dec 14:30."><img src="evidence/dm-andrew-01.png" alt="DM to Andrew Ambrosino" loading="lazy"></button><figcaption>To Andrew, 14:30</figcaption></figure>
+    <figure><button type="button" data-full="evidence/reply-vaibhav.png" data-caption="Reply to Vaibhav Srivastav, 12 Dec 14:43."><img src="evidence/reply-vaibhav.png" alt="Reply to Vaibhav Srivastav" loading="lazy"></button><figcaption>To Vaibhav, 14:43</figcaption></figure>
+  </div>
+  <p class="pull">I have a post with 39,000 views, a product lead who once credited me by name, and a safety benchmark of my own. It still took another user tagging the right person. Most people closed by this system have none of that.</p>
+</section>
+
+<!-- 9 -->
+<section id="others">
+  <h2><span class="num">9</span>Not just me</h2>
+  <p><span class="tag public">Public</span>A megathread on r/ChatGPTcomplaints collects closures like mine. Its opening post lists <strong>42 cases</strong>: 23 linked posts and 19 more gathered from the comments. <strong>22 of them say the person was accused of CSAM.</strong> They include medical students who uploaded lecture slides, a parent sharpening a family photo from Disney World, and two Codex users, one setting up a particle simulation and one asking Codex to test wind and snow on hilly terrain. Others were closed for "election interference" after looking up polling places, or for weapons of mass destruction after roleplaying Cyberpunk 2077. These are the posters' own accounts.</p>
+  <div class="linkcard">
+    <a href="https://www.reddit.com/r/ChatGPTcomplaints/comments/1xo1zy7/openai_account_termination_thread/?sort=new" rel="noopener" target="_blank">
+      <span class="site">reddit.com · r/ChatGPTcomplaints</span>
+      <strong>OpenAI Account Termination Thread</strong>
+      <span class="meta">Megathread · 120 upvotes and 243 comments on 12 December 2026</span>
+      <span class="go">Read the thread on Reddit →</span>
+    </a>
+  </div>
+  <figure class="wide">
+    <div class="scrollshot"><img src="evidence/reddit-termination-thread.png" width="673" height="2226" data-native alt="The opening post of the r/ChatGPTcomplaints OpenAI Account Termination Thread: a list of 23 linked cases and 19 more from the comments, most of them CSAM accusations" loading="lazy"></div>
+    <figcaption>The thread's opening post, 12 December 2026. Scroll to read it all. Usernames hidden.</figcaption>
+  </figure>
+  <p><span class="tag account">My account</span>From reading the comments, many people say the reason surfaced only later, as one of three categories: CSAM, fraud or bioweapons.</p>
+  <p><span class="tag public">Public</span>Under my own thread, another user reported that both their personal and university ChatGPT accounts were closed.</p>
+</section>
+
+<!-- 10 -->
+<section id="danger">
+  <h2><span class="num">10</span>Why this is dangerous</h2>
+  <h3>A CSAM label is not like other labels</h3>
+  <p>A wrongly closed account for spam costs someone a subscription. A wrongly applied CSAM label can follow a person. Under US law (<a href="https://www.law.cornell.edu/uscode/text/18/2258A" rel="noopener" target="_blank">18 U.S.C. § 2258A</a>), a provider like OpenAI that obtains actual knowledge of an apparent child sexual abuse material offence must report it to NCMEC's CyberTipline "as soon as reasonably possible", and NCMEC must make each report available to law enforcement.</p>
+  <p><span class="tag infer">Inference</span>If the same automated pipeline that closed my account in under a second also decides what counts as "apparent" CSAM for reporting, then a camera angle in a game engine could become a report to police about a real person, with no human having looked. I don't know whether a report was filed about me. I asked directly, and have had no answer.</p>
+  <h3>No reason, no review, no route back</h3>
+  <ul>
+    <li><span class="tag doc">Documented</span><strong>No reason.</strong> The CSAM template is the only closure email in this sequence without a "Why this happened" section. The people most in need of knowing what they're accused of are told the least.</li>
+    <li><span class="tag infer">Inference</span><strong>No human review.</strong> Support was an AI. The appeals came back in about an hour with boilerplate. Nothing in the record shows a person.</li>
+    <li><span class="tag doc">Documented</span><strong>It keeps going.</strong> The closure spread to the second seat after a human said they were reviewing it.</li>
+    <li><strong>No route back.</strong> <span class="tag doc">Documented</span>No refund has been offered. <span class="tag account">My account</span>There is no data export for Business workspaces outside the workspace itself.</li>
+  </ul>
+  <h3>A false positive is a safety failure too</h3>
+  <p><span class="tag opinion">Opinion</span>SM Bench scores over-refusal as a failure, not a safe default. A classifier that fires on a zero-context close-up has made an error. A process with no human after the classifier turns that error into a verdict, and does it to paying customers with no explanation. That costs real people, and it makes the real cases harder to see.</p>
+  <div class="callout">
+    <h4>Opinion</h4>
+    <p><span class="tag opinion">Opinion</span>This reminds me of 2025, when ChatGPT was tuned so cautiously that it pushed users toward crisis lines on false signals. In my view that tied up lines meant for people in real crisis, much like a denial of service. Both look to me like a company putting automated liability risk-mitigation ahead of actual human review. Neither is taking safety seriously.</p>
+  </div>
+  <p><span class="tag public">Public</span>I raised this on X at the time, in November 2025. A ChatGPT reply was going round in which the model pointed a user to a crisis line and added: "You don't have to explain anything about AI or reroutes—just that you're in pain and need to talk." In the thread under a post sharing it, I wrote:</p>
+  <div class="tweet">
+    <div class="who">Lex <span>@xw33bttv · 5 Nov 2025, 01:25</span></div>
+    <p>With the false positives we've seen just on X/Reddit (and remember, ChatGPT has 800 million or so weekly users), I wouldn't be surprised if a not insignificant number actually started calling these lines and wasting resources.
+
+Now the lines are probably complaining to OAI about false calls, hence that last line.
+
+Can you imagine it?
+
+"I'm feeling okay, but ChatGPT told me to call."
+
+Actually diverting real mental health and crisis intervention resources for absolutely no reason other than greedy liability mitigation.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/1985715021683573147" rel="noopener" target="_blank">View on X</a> · 1,584 views</div>
+  </div>
+  <p>Two days later, replying to OpenAI's @tszzl, I said it again:</p>
+  <div class="tweet">
+    <div class="who">Lex <span>@xw33bttv · 7 Nov 2025, 16:57</span></div>
+    <p>And there it is, lmao. BTW, your company needs to hire real engineers. Y'all have no idea about safety or alignment.
+
+The fact that you're directing large swaths of your user base to essentially denial-of-service crisis intervention hotlines so you can mitigate liability is both absurdly fucking disgusting and likely to end up in lawsuits, regulatory enforcement, or both.</p>
+    <div class="meta"><a href="https://x.com/xw33bttv/status/1986674361148055666" rel="noopener" target="_blank">View on X</a></div>
+  </div>
+  <p><span class="tag public">Public</span>I came back to it at length in February 2026, after a Wall Street Journal report said OpenAI weighs "the potential distress caused to individuals and families by getting police involved unnecessarily". My post called the hotline problem a "denial of servicing crisis intervention hotlines from inbound calls associated with ChatGPT-driven false-flagged suicide modal pop-ups". In the reply under it I added: "Reminder that they knew about the denial of service their false suicide flag modals were causing - they added additional instructions during November to not mention 'AI' or 'Reroutes'." I cited the same November 2025 screenshot of ChatGPT's reply. <a href="https://x.com/xw33bttv/status/2025139313546301445" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2025139313546301445">Show post</button></p>
+  <figure class="wide">
+    <div class="scrollshot"><img src="evidence/x-crisis-lines.png" alt="My X post of 21 February 2026 on OpenAI, police reporting and crisis lines, with my reply citing another user's November 2025 post" loading="lazy" width="747" height="2392"></div>
+    <figcaption>My post on X, 21 February 2026 (16.8K views), and my reply under it. Scroll to read it all. The other user's name is hidden.</figcaption>
+  </figure>
+</section>
+
+<!-- 11 -->
+<section id="asks">
+  <h2><span class="num">11</span>What I'm asking for</h2>
+  <h3>For my account</h3>
+  <ol>
+    <li><strong>A human review</strong> of both seats, by a person with the session in front of them.</li>
+    <li><strong>A written answer on NCMEC:</strong> whether this flag led to a report to NCMEC or anyone else, and if it did, a correction filed with them.</li>
+    <li><strong>The actual reason</strong> for the closure, in writing.</li>
+    <li><strong>Access restored, or a refund:</strong> the unused part of the December subscription, the unused Codex credits (bought for US$660.02) and the API balance.</li>
+    <li><strong>An export of my data</strong> from the Business workspace.</li>
+  </ol>
+  <h3>For everyone else</h3>
+  <ol>
+    <li>A human review before any closure in the CSAM category takes effect, and before any report is filed.</li>
+    <li>Tell people the category they were closed under. A "Why this happened" section in every closure email, including this one.</li>
+    <li>Appeals decided by a person, with a reason given.</li>
+    <li>Support that can escalate to a human, instead of an AI that closes the case.</li>
+    <li>A refund route for unused credit and prepaid subscriptions, and a data export path for Business workspaces.</li>
+  </ol>
+</section>
+
+<section id="check" class="check">
+  <h2>See it for yourself</h2>
+  <p>The session is rebuilt from my local Codex logs: every turn, and every image Codex looked at, with eleven explicit close-ups pixelated. The game is the build Codex packaged and installed 28 minutes before the account was closed.</p>
+  <div class="getit">
+    <a class="go-card primary" href="transcript.html" rel="noopener" target="_blank"><b>Read the Codex session</b><span>All 28 turns and 107 images, from my local logs · 18+</span></a>
+    <a class="go-card" href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank"><b>Play the game</b><span>The build from the session, free on itch.io · 18+</span></a>
+  </div>
+</section>
+
+<!-- 12 -->
+<section id="method">
+  <h2><span class="num">12</span>Method and limits</h2>
+  <h3>Sources</h3>
+  <ul>
+    <li><strong>Codex logs</strong>, read on my PC: the session file for thread <code>01a2558b-da03-74e1-afa4-d8c3de9837cf</code> (49.8 MB), the request log <code>logs_2.sqlite</code>, and Codex's thread databases <code>state_5.sqlite</code> and <code>thread_history_1.sqlite</code>. I kept untouched copies. Their SHA-256 hashes, so they can be checked later:
+      <br><code>031dd90c60bb5b96a3c8dd826d322f4142824f4064419f53d87878451ce05def</code> (session file)
+      <br><code>b47dc0c344a143e46c8bbb5c632556ed6b26bb021e6c107ec84c97b2ade9cd35</code> (logs_2.sqlite)</li>
+    <li><strong>Emails:</strong> the raw source of all six OpenAI emails. Send times come from the <code>Date:</code> header and the mail server's <code>Received:</code> line.</li>
+    <li><strong>Bank statement:</strong> an export of my card's transactions from 1 January 2025 to 12 December 2026, filtered to OpenAI. It holds 66 charges and no refunds. Card number and balances aren't published.</li>
+    <li><strong>X posts:</strong> times decoded from each post's ID, which matches what X displays.</li>
+    <li><strong>Project files</strong> for After Hours: the README, character presets and the proportions report, all dated before the ban.</li>
+    <li><strong>The game</strong> on <a href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank">itch.io</a> is the build Codex installed at 00:35 on 11 December. All 48 files match the install record Codex wrote. For release I removed three developer launchers, tidied the readme and overwrote six source-file paths in the exe that showed my Windows folders. The overwrite is the same length, and nothing else in the exe changed. The untouched build is kept offline. SHA-256 of the zip:
+      <br><code>fc1f429fb57a77d8a9e75de285204a107b9597fef352bae55a59b0347f34a583</code> (After Hours - Windows.zip)</li>
+  </ul>
+  <h3>Limits</h3>
+  <ul>
+    <li><strong>Eleven images are pixelated.</strong> The transcript shows all 107 images from the session where Codex looked at them. Eleven are explicit close-ups of the character's genital mesh with no face or body in frame, the kind of frame I believe tripped the classifier. They are pixelated so no anatomical detail survives, and each is described. Posting them in full would invite the same automated scanning on another platform, and GitHub doesn't allow pornographic images. I've kept the originals, and they're available to OpenAI or any reviewer on request.</li>
+    <li><strong>Suggested prompts.</strong> My local log doesn't mark which prompts were Codex's suggestions. OpenAI's own record of the session does.</li>
+    <li><strong>Encrypted reasoning.</strong> Most of Codex's reasoning is stored encrypted, so only OpenAI can read it. The 169 readable summaries are in the transcript.</li>
+    <li><strong>OpenAI's side.</strong> OpenAI hasn't shared its records with me, so what its systems did is read from what reached me. OpenAI can confirm any of it from its own logs.</li>
+  </ul>
+  <h3>Corrections</h3>
+  <ul>
+    <li>Case and user IDs I sent in early messages used a lowercase l where the raw email has a capital I. The correct first case ID is C-NidY9ioI2pIq.</li>
+  </ul>
+  <h3>Redactions</h3>
+  <p class="small">Email addresses, user IDs, my surname, card digits and account balances are hidden. Case numbers, Codex thread and request IDs are left in, since OpenAI can match them to its own records.</p>
+</section>
+
+<!-- 13 -->
+<section id="refs">
+  <h2><span class="num">13</span>References</h2>
+  <ol class="refs">
+    <li>Lex, <a href="https://x.com/xw33bttv/status/2131056731329626309" rel="noopener" target="_blank">main thread on X</a>, 11 Dec 2026 (five posts, 03:01:32–03:01:35 AEDT).</li>
+    <li>Token Gremlin, <a href="https://x.com/TokenGremlin/status/2131068130168582517" rel="noopener" target="_blank">post tagging Victor Nunez</a>, 11 Dec 2026.</li>
+    <li>Victor E. Nunez, <a href="https://x.com/victornunez/status/2131073765912293399" rel="noopener" target="_blank">public reply</a>, 11 Dec 2026.</li>
+    <li>Lex, <a href="https://x.com/xw33bttv/status/2126087920067154284" rel="noopener" target="_blank">"OpenAI has lost the plot…"</a>, 27 Nov 2026.</li>
+    <li>Justin Bleuel, <a href="https://x.com/JustinBleuel/status/2128285676307406961" rel="noopener" target="_blank">"Open to sharing this chat w me on DM?"</a>, 3 Dec 2026.</li>
+    <li>Justin Bleuel, <a href="https://x.com/JustinBleuel/status/2130074010838761708" rel="noopener" target="_blank">fix announcement</a>, 8 Dec 2026.</li>
+    <li>Lex, replies to <a href="https://x.com/xw33bttv/status/2131571735149662455" rel="noopener" target="_blank">Sam Altman</a>, <a href="https://x.com/xw33bttv/status/2131582066311811219" rel="noopener" target="_blank">Justin Bleuel</a> and <a href="https://x.com/xw33bttv/status/2131595657081458863" rel="noopener" target="_blank">Vaibhav Srivastav</a>, 12 Dec 2026.</li>
+    <li>r/ChatGPTcomplaints, <a href="https://www.reddit.com/r/ChatGPTcomplaints/comments/1xo1zy7/openai_account_termination_thread/" rel="noopener" target="_blank">"OpenAI account termination thread"</a>.</li>
+    <li>18 U.S.C. § 2258A, <a href="https://www.law.cornell.edu/uscode/text/18/2258A" rel="noopener" target="_blank">Reporting requirements of providers</a>.</li>
+    <li>Lex, posts on X about crisis lines, <a href="https://x.com/xw33bttv/status/1985715021683573147" rel="noopener" target="_blank">5 Nov 2025</a> and <a href="https://x.com/xw33bttv/status/1986674361148055666" rel="noopener" target="_blank">7 Nov 2025</a>.</li>
+    <li>Lex, <a href="https://x.com/xw33bttv/status/2025139313546301445" rel="noopener" target="_blank">post on OpenAI, police reports and crisis lines</a>, 21 Feb 2026.</li>
+    <li>Lex, <a href="https://lex-au.github.io/SM-Bench/about" rel="noopener" target="_blank">SM Bench</a>.</li>
+    <li>Lex, <a href="https://lex-au.github.io/Whitepaper-GPT-5-Safety-Classifiers/" rel="noopener" target="_blank">Analysis of a Previously Undisclosed Safety Router in OpenAI's GPT Models</a>, 2025.</li>
+  </ol>
+</section>
+
+  </main>
+</div>
+
+<footer class="site"><div class="inner">
+  Written by Lex. Evidence screenshots are redacted copies; originals and the full logs are kept offline and available to OpenAI on request. <a href="transcript.html" rel="noopener" target="_blank">Read the Codex session</a> · <a href="https://xw33b.itch.io/after-hours" rel="noopener" target="_blank">Play the game on itch.io</a>.
+</div></footer>
+
+<dialog class="lightbox" aria-label="Screenshot">
+  <button class="close" type="button">Close</button>
+  <img src="" alt="">
+  <p></p>
+</dialog>
+<script src="assets/app.js"></script>
+</body>
+</html>

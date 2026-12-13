@@ -31,7 +31,7 @@ I'm not against classifiers. I work in operational risk and compliance, and I be
 
 **A false positive is a safety failure too.** Over-refusal isn't a safe default. It's an error, and it has a cost. It lands on real people, and it buries the real cases in noise.
 
-**It's a pattern.** In 2025, ChatGPT was tuned so cautiously that it pointed users to crisis lines on false signals. I said at the time that this amounted to a denial of service on lines meant for people in real crisis. Both look to me like automated liability risk-mitigation standing in for actual human review. Neither is taking safety seriously.
+**It's a pattern: liability first, harm to others second.** In 2025, ChatGPT was tuned so cautiously that it pointed users to crisis lines on false signals. That covered OpenAI, but every false call tied up a line meant for someone in real crisis, much like a denial of service. This time the cost falls on the user: a closure on a template named for CSAM, and any report that might follow it, can have legal consequences for a real person, yet no person could carefully review a session of 1,801 tool calls and 107 images in the 52 minutes my first appeal took. Neither is taking safety seriously.
 
 ## What I'm asking for
 

@@ -8,14 +8,16 @@ Read the paper: https://lex-au.github.io/No-Human-in-the-Loop/
 
 On 11 December 2026 at 01:03 Sydney time, my ChatGPT Business workspace was closed while Codex was working on my adult Steam game. The closure email gave no reason. Its raw source shows it was built from a template called `csam-account-email-header`.
 
+**Update, 19 December:** both seats were reinstated, eight days after the first closure. Trust and safety emailed the second seat: "We have determined that we incorrectly deactivated your account access." The main seat has had no such email. Asked why, OpenAI's Victor Nunez confirmed: "it was flag as CSAM internally but we determined it was a false positive after more careful review". There's still no answer on whether anything was reported to NCMEC.
+
 | | |
 |---|---|
 | **0 s** | between my access token being revoked and the closure email being sent |
 | **1 min** | for an AI support agent to close my request for a human review |
 | **~1 hr** | for each appeal to be rejected, both with identical wording |
-| **0** | reasons given, across six emails from trust and safety |
+| **0** | reasons given, across seven emails from trust and safety |
 | **33 hrs** | after an OpenAI lead said they were looking into it, the workspace's second seat was closed too |
-| **US$11,563** | paid to OpenAI since September 2025. The last US$935, paid in the 18 days before the ban, can't be reached |
+| **US$11,563** | paid to OpenAI since September 2025. The last US$935, paid in the 18 days before the ban, was out of reach for 8 days |
 
 The character in the game is an adult: 25 in her spec, 1.70 m, with adult proportions you can check for yourself in 3D at the end of the transcript. Codex built and reworked her over three weeks on this same account, and a search of every Codex message in those 68 threads found no refusal.
 

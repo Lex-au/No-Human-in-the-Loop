@@ -8,7 +8,9 @@ Read the paper: https://lex-au.github.io/No-Human-in-the-Loop/
 
 On 11 December 2026 at 01:03 Sydney time, my ChatGPT Business workspace was closed while Codex was working on my adult Steam game. The closure email gave no reason. Its raw source shows it was built from a template called `csam-account-email-header`.
 
-**Update, 19 December:** both seats were reinstated, eight days after the first closure. Trust and safety emailed the second seat: "We have determined that we incorrectly deactivated your account access." The main seat has had no such email. Asked why, OpenAI's Victor Nunez confirmed: "it was flag as CSAM internally but we determined it was a false positive after more careful review". On NCMEC, he said he doesn't have visibility into whether anything was reported, that OpenAI appears to notify users when something is, and that he has asked.
+**Update, 19 December:** both seats were reinstated, eight days after the first closure. Trust and safety emailed the second seat: "We have determined that we incorrectly deactivated your account access." The main seat has had no such email. Asked why, OpenAI's Victor Nunez confirmed: "it was flag as CSAM internally but we determined it was a false positive after more careful review". On NCMEC, after asking internally, he told me OpenAI has "a strict process to retract the report immediately and notify the NCMEC of our mistake" if a report is submitted in error, and that I'm "in the clear".
+
+If this happens to you, here's [what I'd do](https://lex-au.github.io/No-Human-in-the-Loop/#if-you).
 
 | | |
 |---|---|

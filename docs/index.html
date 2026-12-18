@@ -53,7 +53,7 @@
     </div>
       <div class="status">
       <b>Status</b>
-      Both seats were reinstated on 19 December, eight days after the first closure. At 23:02 on 18 December, trust and safety emailed the second seat: "We have determined that we incorrectly deactivated your account access." About two hours later, the OpenAI lead told me the account "should now be reinstated". The main seat has had no such email. When I asked why, Victor confirmed it: "it was flag as CSAM internally but we determined it was a false positive after more careful review". On NCMEC, he said he doesn't have visibility into whether anything was reported, that "everything i’ve read indicates that we do notify the user when things are reported", and that he'd asked and would let me know either way (<a href="#reinstated">section 9</a>). I will update this page with whatever comes back.
+      Both seats were reinstated on 19 December, eight days after the first closure. OpenAI confirmed it was a CSAM flag and a false positive, and on NCMEC told me "you’re in the clear". <a href="#conclusion">How it ended is in section 0.</a>
     </div>
     </div>
   </div>
@@ -63,6 +63,7 @@
   <nav class="toc" aria-label="Contents">
     <p class="toc-title">Contents</p>
     <ol>
+      <li><a href="#conclusion">Conclusion</a></li>
       <li><a href="#summary">Summary</a></li>
       <li><a href="#reading">How to read this</a></li>
       <li><a href="#background">Background</a></li>
@@ -75,6 +76,7 @@
       <li><a href="#others">Not just me</a></li>
       <li><a href="#danger">Why this is dangerous</a></li>
       <li><a href="#asks">What I'm asking for</a></li>
+      <li><a href="#if-you">If this happens to you</a></li>
       <li><a href="#method">Method and limits</a></li>
       <li><a href="#refs">References</a></li>
     </ol>
@@ -83,10 +85,29 @@
 
   <main id="main">
 
+<!-- 0 -->
+<section id="conclusion">
+  <h2><span class="num">0</span>Conclusion</h2>
+  <h3>How it ended</h3>
+  <ul>
+    <li><span class="tag doc">Documented</span><strong>Reinstated.</strong> Both seats were restored on 18 and 19 December, eight days after the first closure. Trust and safety emailed the second seat: "We have determined that we incorrectly deactivated your account access." The main seat, the one closed on the CSAM template, got no email.</li>
+    <li><span class="tag doc">Documented</span><strong>It was a CSAM flag, and it was wrong.</strong> OpenAI's Victor Nunez told me: "it was flag as CSAM internally but we determined it was a false positive after more careful review".</li>
+    <li><span class="tag doc">Documented</span><strong>NCMEC.</strong> After asking internally, he passed on: "they’ve asked me to reassure you that, in the event a report is submitted in error, we have a strict process to retract the report immediately and notify the NCMEC of our mistake", and "you’re in the clear ✅".</li>
+    <li><span class="tag doc">Documented</span><strong>Still no reason from trust and safety.</strong> None of its seven emails gave one. Every answer came by DM, from one person, after this paper went public (<a href="#reinstated">section 9</a>).</li>
+    <li><span class="tag account">My account</span><strong>Still open:</strong> my formal access request under Australian Privacy Principle 12, due around 14 January, and the refund demand I sent with it.</li>
+  </ul>
+  <h3>Where I've landed</h3>
+  <p><span class="tag opinion">Opinion</span>Victor wrote: "we need to find a way to better handle these false positives". I agree. And to be fair to him, he kept his word, kept chasing it after every formal channel had said no, and came back with an answer on the one question that mattered most to me.</p>
+  <p><span class="tag opinion">Opinion</span>I also get the scale. With something like a billion people using ChatGPT every week, nobody can hand-review every flag, and at that size automated classifiers aren't optional. There's no easy answer here, and I'm not pretending there is.</p>
+  <p><span class="tag opinion">Opinion</span>But scale is a reason to put people where the stakes are highest, not a reason to have none. In risk and compliance you don't review everything; you review in proportion to the harm a mistake can do. A spam flag can be automated end to end. A CSAM flag carries a legal duty to report and can follow a real person, so it should get a human before the closure lands, a category the person is told, and an appeal a person decides. Mine had two appeals rejected within an hour each, and the "more careful review" that cleared it came eight days later, after I went public.</p>
+  <p><span class="tag opinion">Opinion</span>It worked out for me because I had a following, a paper trail, and a day job that taught me how to use both. Most of the people in that megathread (<a href="#others">section 10</a>) have none of that. Getting your account back, and a straight answer on NCMEC, shouldn't depend on going viral. If it happens to you, <a href="#if-you">section 13</a> is what I'd do.</p>
+  <p class="small">The rest of this paper is the record as it happened, from 11 December on.</p>
+</section>
+
 <!-- 1 -->
 <section id="summary">
   <h2><span class="num">1</span>Summary</h2>
-  <p class="lede">On 11 December 2026 at 01:03 Sydney time, my ChatGPT Business workspace was closed while Codex was working on my adult Steam game. The closure email gave no reason. Its raw source shows it was built from a template OpenAI's own code names <code>csam-account-email-header</code>. On 12 December, 33 hours after an OpenAI lead told me they were looking into it, the workspace's second seat was closed too. On 18 and 19 December, after this paper went public, both seats were reinstated, with an email saying the deactivation was incorrect. An OpenAI lead then confirmed the account had been flagged as CSAM internally, and that it was a false positive. Whether anything was reported to NCMEC isn't confirmed: he said he doesn't have visibility into it, and has asked.</p>
+  <p class="lede">On 11 December 2026 at 01:03 Sydney time, my ChatGPT Business workspace was closed while Codex was working on my adult Steam game. The closure email gave no reason. Its raw source shows it was built from a template OpenAI's own code names <code>csam-account-email-header</code>. On 12 December, 33 hours after an OpenAI lead told me they were looking into it, the workspace's second seat was closed too. On 18 and 19 December, after this paper went public, both seats were reinstated, with an email saying the deactivation was incorrect. An OpenAI lead then confirmed the account had been flagged as CSAM internally, and that it was a false positive. On NCMEC, after asking internally, he told me: "you’re in the clear".</p>
   <div class="stats" role="list">
     <div class="stat" role="listitem"><div class="v red">0 s</div><div class="l">between my access token being revoked and the closure email being sent</div></div>
     <div class="stat" role="listitem"><div class="v">1 min</div><div class="l">for an AI support agent to close my request for a human review</div></div>
@@ -195,7 +216,7 @@
     <li class="key"><span class="when"><span class="aedt">Fri 11 Dec 04:07</span><span class="utc">Thu 10 Dec 17:07 UTC</span></span><span class="what">Victor DMs me: "i'm taking a look at your case". First contact from a human at OpenAI.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">DM screenshot</button></span></li>
     <li><span class="when"><span class="aedt">Fri 11 Dec 04:09:13</span><span class="utc">Thu 10 Dec 17:09:13 UTC</span></span><span class="what">Victor replies publicly: "i'm looking into this and just sent you a DM".</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/victornunez/status/2131073765912293399" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131073765912293399">Show post</button></span></li>
     <li><span class="when"><span class="aedt">Fri 11 Dec 04:14</span><span class="utc">Thu 10 Dec 17:14 UTC</span></span><span class="what">I send my account email. Victor: "i'll take a look and get back to you once I know more".</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">DM screenshot</button></span></li>
-    <li><span class="when"><span class="aedt">Sat 12 Dec 02:49</span><span class="utc">Fri 11 Dec 15:49 UTC</span></span><span class="what">I follow up about the CSAM template and ask whether anything was reported to NCMEC. No answer until 19 December, and then only that he couldn't see it.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-02.png|evidence/dm-victor-03.png" data-caption="My follow-up, 12 Dec 02:49 (part 1). / My follow-up, 12 Dec 02:49 (part 2).">DM screenshot</button></span></li>
+    <li><span class="when"><span class="aedt">Sat 12 Dec 02:49</span><span class="utc">Fri 11 Dec 15:49 UTC</span></span><span class="what">I follow up about the CSAM template and ask whether anything was reported to NCMEC. Answered on 19 December: "you’re in the clear".</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-02.png|evidence/dm-victor-03.png" data-caption="My follow-up, 12 Dec 02:49 (part 1). / My follow-up, 12 Dec 02:49 (part 2).">DM screenshot</button></span></li>
     <li class="key"><span class="when"><span class="aedt">Sat 12 Dec 13:01:40</span><span class="utc">Sat 12 Dec 02:01:40 UTC</span></span><span class="what">The second seat is closed as a linked account. Case C-N91j9EtaeSv6. <span class="gap">33 h after "taking a look"</span></span><span class="src"><span class="tag doc">Documented</span>Email Date header <button type="button" class="shot" data-full="evidence/seat2-01-closure-email.png" data-caption="Second seat closure, 12 Dec 13:01 (standard template).">Screenshot</button></span></li>
     <li><span class="when"><span class="aedt">Sat 12 Dec 13:07:59</span><span class="utc">Sat 12 Dec 02:07:59 UTC</span></span><span class="what">I reply to Sam Altman's post.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131571735149662455" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131571735149662455">Show post</button></span></li>
     <li><span class="when"><span class="aedt">Sat 12 Dec 13:49:02</span><span class="utc">Sat 12 Dec 02:49:02 UTC</span></span><span class="what">I reply to Justin Bleuel's post.</span><span class="src"><span class="tag public">Public</span><a href="https://x.com/xw33bttv/status/2131582066311811219" rel="noopener" target="_blank">X post</a> <button type="button" class="xshow" data-tweet="2131582066311811219">Show post</button></span></li>
@@ -213,6 +234,7 @@
     <li><span class="when"><span class="aedt">Sat 19 Dec</span><span class="utc">Fri 18 Dec</span></span><span class="what">Both seats log in again. The main seat, closed on the CSAM template, has had no email saying it was restored.</span><span class="src"><span class="tag account">My account</span></span></li>
     <li class="key"><span class="when"><span class="aedt">Sat 19 Dec</span><span class="utc">Fri 18 Dec</span></span><span class="what">I ask Victor why it happened, and whether anything was reported to NCMEC. He replies: "i can’t provide too much detail but it was flag as CSAM internally but we determined it was a false positive after more careful review". On NCMEC: "i don’t have visibility into whether it has been reported to NCMEC, based on what i’m reading, looks like we notify users if so", and he has asked.</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-07.png" data-caption="My reply and Victor&#x27;s answer, 19 Dec.">DM screenshot</button></span></li>
     <li><span class="when"><span class="aedt">Sat 19 Dec 01:56</span><span class="utc">Fri 18 Dec 14:56 UTC</span></span><span class="what">After I explain why a false report matters to me, Victor: "we need to find a way to better handle these false positives", "everything i’ve read indicates that we do notify the user when things are reported", "but i will let you know either way". Then: "best of luck with everything and sorry for the trouble!"</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-08.png" data-caption="Victor on NCMEC, my reply and his last message, 19 Dec (to 01:56).">DM screenshot</button></span></li>
+    <li class="key"><span class="when"><span class="aedt">Sat 19 Dec</span><span class="utc">Fri 18 Dec</span></span><span class="what">Victor passes on OpenAI's answer: "they’ve asked me to reassure you that, in the event a report is submitted in error, we have a strict process to retract the report immediately and notify the NCMEC of our mistake", and "you’re in the clear ✅".</span><span class="src"><span class="tag doc">Documented</span><button type="button" class="shot" data-full="evidence/dm-victor-09.png" data-caption="Victor passes on OpenAI&#x27;s answer on NCMEC, 19 Dec.">DM screenshot</button></span></li>
   </ol>
 </section>
 
@@ -471,7 +493,7 @@ i'm looking into this and just sent you a DM</p>
   <h3>Victor E. Nunez (OpenAI)</h3>
   <p><span class="tag doc">Documented</span>Victor first messaged me at 04:07 on 11 December. I followed up twice on 12 December, at 02:49 and 14:11. The reply came at 16:23 that afternoon: "i have submitted your case to the right team", but they "haven’t heard back yet". <button type="button" class="shot" data-full="evidence/dm-victor-05.png" data-caption="Victor&#x27;s DM reply, 12 Dec 16:23.">Screenshot</button></p>
   <details class="more">
-    <summary>Read the full DM thread with Victor E. Nunez <span>31 messages</span></summary>
+    <summary>Read the full DM thread with Victor E. Nunez <span>34 messages</span></summary>
   <div class="thread">
     <div class="thread-head"><b>Victor E. Nunez</b><span>X direct messages · 11–19 Dec</span></div>
     <p class="stamp">Fri 11 Dec, 04:07 <button type="button" class="shot" data-full="evidence/dm-victor-01.png" data-caption="Victor&#x27;s first DM and my reply, 11 Dec 04:07. My email address blacked out.">Screenshot</button></p>
@@ -563,6 +585,11 @@ So I really do need an answer on whether anything was reported to NCMEC, and if 
     <div class="msg them">but i will let you know either way</div>
     <p class="stamp">Sat 19 Dec, 01:56</p>
     <div class="msg them">best of luck with everything and sorry for the trouble!</div>
+    <p class="stamp">Sat 19 Dec <button type="button" class="shot" data-full="evidence/dm-victor-09.png" data-caption="Victor passes on OpenAI&#x27;s answer on NCMEC, 19 Dec.">Screenshot</button></p>
+    <div class="msg them">they’ve asked me to reassure you that, in the event a report is submitted in error, we have a strict process to retract the report immediately and notify the NCMEC of our mistake</div>
+    <div class="msg them">you’re in the clear ✅</div>
+    <div class="msg me">Thank you, that means alot.</div>
+    <div class="msg-meta">Seen</div>
   </div>
   </details>
   <p><span class="tag doc">Documented</span>Before that reply came, Victor had commented on another account's post on X. At 16:20 I replied under the comment, quoting my original post: "I aint having much fun either 😩". <button type="button" class="shot" data-full="evidence/reply-victor-public.png" data-caption="12 Dec 16:20: my public reply under Victor&#x27;s comment on another account&#x27;s post. Cropped to the two posts; my user ID in the quoted email blacked out.">Screenshot</button> The DM reply came three minutes later. It didn't say whether anything was reported to NCMEC.</p>
@@ -580,13 +607,15 @@ So I really do need an answer on whether anything was reported to NCMEC, and if 
   <p><span class="tag account">My account</span>Both seats log in again. The main seat, the one closed on the CSAM template, has had no email saying it was restored or that its closure was a mistake. Neither message gave a reason.</p>
   <p><span class="tag doc">Documented</span>So I asked Victor why, and whether anything had been reported to NCMEC. He confirmed what the raw email had shown: "i can’t provide too much detail but it was flag as CSAM internally but we determined it was a false positive after more careful review". <button type="button" class="shot" data-full="evidence/dm-victor-07.png" data-caption="My reply and Victor&#x27;s answer, 19 Dec.">Screenshot</button></p>
   <p><span class="tag doc">Documented</span>On NCMEC, he wrote: "i don’t have visibility into whether it has been reported to NCMEC, based on what i’m reading, looks like we notify users if so", and "but i’ve asked just to be safe". After I explained why it matters to me, he added: "we need to find a way to better handle these false positives", "everything i’ve read indicates that we do notify the user when things are reported", and "but i will let you know either way". His last message, at 01:56: "best of luck with everything and sorry for the trouble!" <button type="button" class="shot" data-full="evidence/dm-victor-08.png" data-caption="Victor on NCMEC, my reply and his last message, 19 Dec (to 01:56).">Screenshot</button></p>
-  <p><span class="tag infer">Inference</span>So whether a report went to NCMEC is still unconfirmed, and the OpenAI lead handling my case couldn't see it himself.</p>
+  <p><span class="tag doc">Documented</span>Shortly after, he came back with an answer from inside OpenAI: "they’ve asked me to reassure you that, in the event a report is submitted in error, we have a strict process to retract the report immediately and notify the NCMEC of our mistake", and "you’re in the clear ✅". <button type="button" class="shot" data-full="evidence/dm-victor-09.png" data-caption="Victor passes on OpenAI&#x27;s answer on NCMEC, 19 Dec.">Screenshot</button></p>
+  <p><span class="tag infer">Inference</span>The OpenAI lead handling my case couldn't see whether a report had been made. It took him asking inside OpenAI to get me an answer.</p>
   <p><span class="tag infer">Inference</span>Like every response before it, this came only after I went public: this paper went up on 15 December, and the same day I sent OpenAI's privacy team a formal request under Australian privacy law.</p>
   <div class="figs">
     <figure><button type="button" data-full="evidence/seat2-04-access-restored.png" data-caption="Second seat access restored, 18 Dec 23:02, case C-N91j9EtaeSv6."><img src="evidence/seat2-04-access-restored.png" alt="Access Restored email from trust and safety" loading="lazy"></button><figcaption>Access restored, 18 Dec 23:02</figcaption></figure>
     <figure><button type="button" data-full="evidence/dm-victor-06.png" data-caption="Victor&#x27;s DM, 19 Dec 01:14."><img src="evidence/dm-victor-06.png" alt="DM screenshot 6" loading="lazy"></button><figcaption>19 Dec, 01:14</figcaption></figure>
     <figure><button type="button" data-full="evidence/dm-victor-07.png" data-caption="My reply and Victor&#x27;s answer, 19 Dec."><img src="evidence/dm-victor-07.png" alt="DM screenshot 7" loading="lazy"></button><figcaption>19 Dec: "flag as CSAM internally"</figcaption></figure>
     <figure><button type="button" data-full="evidence/dm-victor-08.png" data-caption="Victor on NCMEC, my reply and his last message, 19 Dec (to 01:56)."><img src="evidence/dm-victor-08.png" alt="DM screenshot 8" loading="lazy"></button><figcaption>19 Dec: "i don’t have visibility"</figcaption></figure>
+    <figure><button type="button" data-full="evidence/dm-victor-09.png" data-caption="Victor passes on OpenAI&#x27;s answer on NCMEC, 19 Dec."><img src="evidence/dm-victor-09.png" alt="DM screenshot 9" loading="lazy"></button><figcaption>19 Dec: "you’re in the clear"</figcaption></figure>
   </div>
 
   <h3>Justin Bleuel (OpenAI, head of product for ChatGPT)</h3>
@@ -683,7 +712,7 @@ Can you please look into this, Vaibhav.</p>
   <h2><span class="num">11</span>Why this is dangerous</h2>
   <h3>A CSAM label is not like other labels</h3>
   <p>A wrongly closed account for spam costs someone a subscription. A wrongly applied CSAM label can follow a person. Under US law (<a href="https://www.law.cornell.edu/uscode/text/18/2258A" rel="noopener" target="_blank">18 U.S.C. § 2258A</a>), a provider like OpenAI that obtains actual knowledge of an apparent child sexual abuse material offence must report it to NCMEC's CyberTipline "as soon as reasonably possible", and NCMEC must make each report available to law enforcement.</p>
-  <p><span class="tag infer">Inference</span>If the same automated pipeline that closed my account in under a second also decides what counts as "apparent" CSAM for reporting, then a camera angle in a game engine could become a report to police about a real person, with no human having looked. OpenAI has since confirmed the CSAM flag, and that it was a false positive, but not whether a report was filed about me. Asked directly, the OpenAI lead said he doesn't have visibility into it, that OpenAI appears to notify users when something is reported, and that he has asked.</p>
+  <p><span class="tag infer">Inference</span>If the same automated pipeline that closed my account in under a second also decides what counts as "apparent" CSAM for reporting, then a camera angle in a game engine could become a report to police about a real person, with no human having looked. OpenAI has since confirmed the CSAM flag was a false positive. On NCMEC, the OpenAI lead first said he couldn't see whether anything had been reported. After asking internally, he told me OpenAI retracts reports submitted in error, and that I'm "in the clear". I got that answer because I could ask someone directly. Most people can't.</p>
   <h3>No reason, no review, no route back</h3>
   <ul>
     <li><span class="tag doc">Documented</span><strong>No reason.</strong> The CSAM template is the only closure email in this sequence without a "Why this happened" section. The people most in need of knowing what they're accused of are told the least.</li>
@@ -733,7 +762,7 @@ The fact that you're directing large swaths of your user base to essentially den
 <section id="asks">
   <h2><span class="num">12</span>What I'm asking for</h2>
   <h3>For my account</h3>
-  <p><span class="tag account">My account</span>Update, 19 December: both seats work again. The second seat has it in writing that it was incorrectly deactivated, and an OpenAI lead has told me by DM that the account was flagged as CSAM internally and that it was a false positive. On NCMEC, he said he doesn't have visibility and has asked. That, and everything else below, is still open.</p>
+  <p><span class="tag account">My account</span>Update, 19 December: both seats work again. The second seat has it in writing that it was incorrectly deactivated, and an OpenAI lead has told me by DM that the account was flagged as CSAM internally and that it was a false positive. On NCMEC, OpenAI told me through him that I'm "in the clear". The rest of the list below is still open.</p>
   <ol>
     <li><strong>A human review</strong> of both seats, by a person with the session in front of them.</li>
     <li><strong>A written answer on NCMEC:</strong> whether this flag led to a report to NCMEC or anyone else, and if it did, a correction filed with them.</li>
@@ -752,6 +781,23 @@ The fact that you're directing large swaths of your user base to essentially den
   </ol>
 </section>
 
+<!-- 13 -->
+<section id="if-you">
+  <h2><span class="num">13</span>If this happens to you</h2>
+  <p>What I'd do, in order, knowing what I know now. I'm not a lawyer, and this isn't legal advice.</p>
+  <ol>
+    <li><strong>Save everything as it happens.</strong> Screenshot every email and message, write down the times and case numbers, and don't delete anything. A timeline written on the day is worth more than one rebuilt later.</li>
+    <li><strong>Check the raw source of the closure email.</strong> In Gmail it's ⋮ → Show original; most mail apps have a "view source" option. Search it for <code>csam</code>, and compare it with OpenAI's standard closure email, which has a "Why this happened" section (<a href="#template">5.2</a>). That's how I found out what I'd been flagged for.</li>
+    <li><strong>Appeal, and ask for a human review in writing.</strong> Even if an AI answers, the request is on record with a case number.</li>
+    <li><strong>Ask for your data, formally.</strong> In Australia that's an access request under Australian Privacy Principle 12; in the UK or EU, a subject access request under the GDPR; in California, a request to know under the CCPA. Send it to the privacy contact in OpenAI's privacy policy. Ask for the recorded reason, any review notes, and any disclosure of your information to third parties, NCMEC and law enforcement included. Organisations generally have 30 days under APP 12, one month under the GDPR and 45 days under the CCPA, with extensions in some cases. If a record about you is wrong, ask for it to be corrected (APP 13, or GDPR Article 16).</li>
+    <li><strong>Ask about NCMEC directly, in writing.</strong> If the template or anything else points to a CSAM flag, ask whether a report was made and, if it was, whether it has been retracted. <span class="tag doc">Documented</span>OpenAI told me it has "a strict process to retract the report immediately and notify the NCMEC of our mistake" when a report is submitted in error. Hold them to it.</li>
+    <li><strong>Ask for your money back, with a deadline.</strong> Unused credits and prepaid time can be claimed under your consumer law: in Australia, the consumer guarantees in the Australian Consumer Law. Your bank's dispute process is the last resort.</li>
+    <li><strong>Export your data while you can.</strong> A Business workspace can only be exported from inside the workspace (<a href="#findings">section 5.6</a>), so export regularly, not after a closure.</li>
+    <li><strong>If you go public, keep it factual.</strong> Black out your email, user ID and anything else private, and post the evidence, not just the anger. That's what got my case in front of a person.</li>
+    <li><strong>Get legal advice if you're worried about a report,</strong> especially if your job, like mine, depends on a clean record.</li>
+  </ol>
+</section>
+
 <section id="check" class="check">
   <h2>See it for yourself</h2>
   <p>The session is rebuilt from my local Codex logs: every turn, and every image Codex looked at, in full. The game is the build Codex packaged and installed 28 minutes before the account was closed.</p>
@@ -761,9 +807,9 @@ The fact that you're directing large swaths of your user base to essentially den
   </div>
 </section>
 
-<!-- 13 -->
+<!-- 14 -->
 <section id="method">
-  <h2><span class="num">13</span>Method and limits</h2>
+  <h2><span class="num">14</span>Method and limits</h2>
   <h3>Sources</h3>
   <ul>
     <li><strong>Codex logs</strong>, read on my PC: the session file for thread <code>01a2558b-da03-74e1-afa4-d8c3de9837cf</code> (49.8 MB), the request log <code>logs_2.sqlite</code>, and Codex's thread databases <code>state_5.sqlite</code> and <code>thread_history_1.sqlite</code>. I kept untouched copies. Their SHA-256 hashes, so they can be checked later:
@@ -791,9 +837,9 @@ The fact that you're directing large swaths of your user base to essentially den
   <p class="small">Email addresses, user IDs, my surname, card digits and account balances are hidden. Case numbers, Codex thread and request IDs are left in, since OpenAI can match them to its own records.</p>
 </section>
 
-<!-- 14 -->
+<!-- 15 -->
 <section id="refs">
-  <h2><span class="num">14</span>References</h2>
+  <h2><span class="num">15</span>References</h2>
   <ol class="refs">
     <li>Lex, <a href="https://x.com/xw33bttv/status/2131056731329626309" rel="noopener" target="_blank">main thread on X</a>, 11 Dec 2026 (five posts, 03:01:32–03:01:35 AEDT).</li>
     <li>Token Gremlin, <a href="https://x.com/TokenGremlin/status/2131068130168582517" rel="noopener" target="_blank">post tagging Victor Nunez</a>, 11 Dec 2026.</li>

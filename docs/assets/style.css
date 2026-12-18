@@ -118,7 +118,7 @@ h1 { font: 700 clamp(2.3rem, 5.4vw, 3.9rem)/1.06 var(--serif); letter-spacing: -
 .toc { display: none; }
 @media (min-width: 1100px) {
   .toc { display: block; position: sticky; top: 1.5rem; align-self: start; max-height: calc(100vh - 3rem); overflow: auto; padding-top: 3rem; font: 0.86rem/1.45 var(--sans); }
-  .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+  .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc -1; }
   .toc li { counter-increment: toc; margin: 0 0 0.15rem; }
   .toc a { display: block; padding: 0.32rem 0.6rem; color: var(--muted); text-decoration: none; border-left: 2px solid transparent; }
   .toc li a::before { content: counter(toc) ". "; font-variant-numeric: tabular-nums; }
